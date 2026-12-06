@@ -1,7 +1,7 @@
 {
   "h_index": 11,
-  "total_cites": 308,
-  "fetched": "01 November 2026",
+  "total_cites": 318,
+  "fetched": "06 December 2026",
   "works": [
     {
       "key": "thedifferencebetweengeneralistandspecialisttheeffectsofwidefluctuationsinmainfoodabundanceonnumbersandreproductionoftwocoexistingpredators",
@@ -9,7 +9,7 @@
       "author": "E Korpimäki, K Hongisto, G Masoero, T Laaksonen",
       "journal": "Journal of Avian Biology",
       "number": "51 (8)",
-      "cites": 43,
+      "cites": 45,
       "year": 2020
     },
     {
@@ -18,7 +18,7 @@
       "author": "F De Pascalis, B De Felice, M Parolini, D Pisu, D Pala, D Antonioli, ...",
       "journal": "Marine Pollution Bulletin",
       "number": "182, 114030",
-      "cites": 39,
+      "cites": 40,
       "year": 2022
     },
     {
@@ -27,7 +27,7 @@
       "author": "G Masoero, C Morosinotto, T Laaksonen, E Korpimäki",
       "journal": "Behavioral Ecology and Sociobiology",
       "number": "72 (10), 159",
-      "cites": 33,
+      "cites": 34,
       "year": 2018
     },
     {
@@ -36,7 +36,7 @@
       "author": "G Masoero, T Laaksonen, C Morosinotto, E Korpimäki",
       "journal": "Oecologia",
       "number": "192 (3), 699-711",
-      "cites": 31,
+      "cites": 32,
       "year": 2020
     },
     {
@@ -45,7 +45,7 @@
       "author": "D Baroni, G Masoero, E Korpimäki, C Morosinotto, T Laaksonen",
       "journal": "Forest Ecology and Management",
       "number": "483, 118925",
-      "cites": 23,
+      "cites": 24,
       "year": 2021
     },
     {
@@ -63,7 +63,7 @@
       "author": "ER Ivimey-Cook, A Sánchez-Tójar, I Berberi, A Culina, DG Roche, ...",
       "journal": "Proceedings of the Royal Society B: Biological Sciences",
       "number": "292 (2055)",
-      "cites": 17,
+      "cites": 18,
       "year": 2025
     },
     {
@@ -76,6 +76,15 @@
       "year": 2016
     },
     {
+      "key": "traitspecificsensitivedevelopmentalwindowswinggrowthbestintegratesweatherconditionsencounteredthroughoutthedevelopmentofnestlingalpineswifts",
+      "title": "Trait‐specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts",
+      "author": "G Masoero, MN Dumas, JGA Martin, P Bize",
+      "journal": "Ecology and Evolution",
+      "number": "14 (6), e11491",
+      "cites": 15,
+      "year": 2024
+    },
+    {
       "key": "apparentconstantadultsurvivalofasandmartinripariaripariapopulationinrelationtoclimaticvariables",
       "title": "Apparent constant adult survival of a Sand Martin Riparia riparia population in relation to climatic variables",
       "author": "G Masoero, A Tamietti, G Boano, E Caprio",
@@ -85,21 +94,12 @@
       "year": 2016
     },
     {
-      "key": "traitspecificsensitivedevelopmentalwindowswinggrowthbestintegratesweatherconditionsencounteredthroughoutthedevelopmentofnestlingalpineswifts",
-      "title": "Trait‐specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts",
-      "author": "G Masoero, MN Dumas, JGA Martin, P Bize",
-      "journal": "Ecology and Evolution",
-      "number": "14 (6), e11491",
-      "cites": 14,
-      "year": 2024
-    },
-    {
       "key": "adultbodymassisheritablepositivelygeneticallycorrelatedandunderselectionofdifferingshapesbetweenthesexesinabirdwithlittleapparentsexualdimorphism",
       "title": "Adult body mass is heritable, positively genetically correlated and under selection of differing shapes between the sexes in a bird with little apparent sexual dimorphism",
       "author": "MN Dumas, S St. Lawrence, G Masoero, P Bize, JGA Martin",
       "journal": "Journal of Animal Ecology",
       "number": "93 (5), 567-582",
-      "cites": 13,
+      "cites": 14,
       "year": 2024
     },
     {
@@ -108,7 +108,7 @@
       "author": "G Masoero, KG Gencheva, N Ioset, LF Bersier, F Tettamanti, P Bize",
       "journal": "Royal Society Open Science",
       "number": "11 (3), 231295",
-      "cites": 7,
+      "cites": 8,
       "year": 2024
     },
     {
@@ -239,10 +239,10 @@
     },
     {
       "key": "anewlifeforavocettabeginsin2025",
-      "title": "A new life for Avocetta begins in 2025",
+      "title": "A NEW LIFE FOR AVOCETTA BEGINS IN 2025.",
       "author": "M Morganti, A Costanzo, G Assandri, C Battisti, G Bazzi, L Campioni, ...",
       "journal": "Avocetta",
-      "number": "49, 1-3",
+      "number": "49, 5",
       "cites": 0,
       "year": 2025
     },
