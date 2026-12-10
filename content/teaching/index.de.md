@@ -44,7 +44,7 @@ __2026__
 
 - __Anna Kohler__. Masterarbeit — Universität Zürich, Schweiz. "__Auswirkungen von Hitzewellen auf Verhalten und Physiologie der Küken des Alpenseglers (_Tachymarptis melba_), einer urban brütenden Art__". *Laufend.*
 
-- __Federica Friso__. Erasmus+-Praktikum — Università degli Studi di Padova, Italien. "__Untersuchung der Auswirkungen von Hitzewellen auf das Verhalten von Alpensegler-Küken mit Fotofallen__". *Laufend.*
+- __Federica Friso__. Erasmus+-Praktikum — Università degli Studi di Padova, Italien. "__Untersuchung der Auswirkungen von Hitzewellen auf das Verhalten von Alpensegler-Küken mit Fotofallen__". *Abgeschlossen im September 2026.*
 
 __2025__
 

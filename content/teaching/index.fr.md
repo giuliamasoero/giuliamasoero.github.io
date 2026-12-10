@@ -44,7 +44,7 @@ __2026__
 
 - __Anna Kohler__. Mémoire de master — Université de Zurich, Suisse. "__Effets des vagues de chaleur sur le comportement et la physiologie des oisillons du martinet à ventre blanc (_Tachymarptis melba_), une espèce nichant en milieu urbain__". *En cours.*
 
-- __Federica Friso__. Stage Erasmus+ — Università degli Studi di Padova, Italie. "__Étude des effets des vagues de chaleur sur le comportement des oisillons de martinet à ventre blanc à l'aide de pièges photographiques__". *En cours.*
+- __Federica Friso__. Stage Erasmus+ — Università degli Studi di Padova, Italie. "__Étude des effets des vagues de chaleur sur le comportement des oisillons de martinet à ventre blanc à l'aide de pièges photographiques__". *Terminé en septembre 2026.*
 
 __2025__
 

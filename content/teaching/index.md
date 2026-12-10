@@ -44,7 +44,7 @@ __2026__
 
 - __Anna Kohler__. MSc thesis — University of Zurich, Switzerland. "__Effects of heatwaves on the behaviour and physiology of nestlings of an urban-breeding species, the Alpine swift (_Tachymarptis melba_)__". *Ongoing.*
 
-- __Federica Friso__. Erasmus+ intern — University of Padova, Italy. "__Investigating effects of heatwaves on the behaviour of nestling Alpine swifts using camera traps__". *Ongoing.*
+- __Federica Friso__. Erasmus+ intern — University of Padova, Italy. "__Investigating effects of heatwaves on the behaviour of nestling Alpine swifts using camera traps__". *Completed September 2026.*
 
 __2025__
 

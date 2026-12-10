@@ -44,7 +44,7 @@ __2026__
 
 - __Anna Kohler__. Tesi MSc — Università di Zurigo, Svizzera. "__Effetti delle ondate di calore sul comportamento e la fisiologia dei pulli del rondone maggiore (_Tachymarptis melba_), una specie nidificante in ambiente urbano__". *In corso.*
 
-- __Federica Friso__. Tirocinio Erasmus+ — Università degli Studi di Padova, Italia. "__Effetti delle ondate di calore sul comportamento dei pulli di rondone maggiore mediante foto-trappole__". *In corso.*
+- __Federica Friso__. Tirocinio Erasmus+ — Università degli Studi di Padova, Italia. "__Effetti delle ondate di calore sul comportamento dei pulli di rondone maggiore mediante foto-trappole__". *Concluso a settembre 2026.*
 
 __2025__
 
