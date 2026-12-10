@@ -400,6 +400,34 @@ if (length(stale_listed)) {
 works_filtered <- works_filtered %>%
   filter(!superseded) %>%
   select(-published_as, -superseded, -listed_superseded, -auto_superseded)
+
+# Preprints that have been published, but whose journal article is NOT on ORCID
+# yet. The preprint's entry is turned into the published one. Once the article
+# itself is on ORCID, that record is used and the line here can be deleted.
+published_replacements <- tribble(
+  ~preprint_doi,        ~published_doi,       ~published_year, ~published_title,
+  "10.32942/x2ss6z",    "10.1002/jav.03635",  2026L,           "Low levels of extra-pair paternity in the long-lived colonial Alpine swift Tachymarptis melba"
+)
+
+for (i in seq_len(nrow(published_replacements))) {
+  r <- published_replacements[i, ]
+  dois <- str_to_lower(coalesce(works_filtered$doi, ""))
+  pre_row <- which(dois == r$preprint_doi)
+  if (length(pre_row) == 0) next
+  if (r$published_doi %in% dois) {
+    # the article is on ORCID as well: just drop the preprint
+    works_filtered <- works_filtered[-pre_row, ]
+  } else {
+    works_filtered$title[pre_row] <- r$published_title
+    works_filtered$key[pre_row] <- norm_title(r$published_title)
+    works_filtered$year[pre_row] <- r$published_year
+    works_filtered$doi[pre_row] <- r$published_doi
+    works_filtered$orcid_type[pre_row] <- "journal-article"
+    works_filtered$is_pre[pre_row] <- FALSE
+    # ORCID's URL field points at the preprint, and would win over the DOI
+    works_filtered$orcid_url[pre_row] <- NA_character_
+  }
+}
 ```
 
 ```{r, include = FALSE}
