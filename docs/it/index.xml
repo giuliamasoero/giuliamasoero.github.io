@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Giulia Masoero</title>
-    <link>/it/</link>
-      <atom:link href="/it/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/it/</link>
+      <atom:link href="https://giuliamasoero.github.io/it/index.xml" rel="self" type="application/rss+xml" />
     <description>Giulia Masoero</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>it-it</language><copyright>© Giulia Masoero</copyright><lastBuildDate>Sat, 23 May 2026 09:00:00 +0000</lastBuildDate>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Giulia Masoero</title>
-      <link>/it/</link>
+      <link>https://giuliamasoero.github.io/it/</link>
     </image>
     
     <item>
       <title>Salvare i rondoni, capire il clima</title>
-      <link>/it/project/rescue-swifts/</link>
+      <link>https://giuliamasoero.github.io/it/project/rescue-swifts/</link>
       <pubDate>Sat, 02 May 2026 00:00:00 +0000</pubDate>
-      <guid>/it/project/rescue-swifts/</guid>
+      <guid>https://giuliamasoero.github.io/it/project/rescue-swifts/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h2 id=&#34;salvare-i-rondoni-capire-il-clima-uno-studio-europeo-nei-centri-di-recupero&#34;&gt;Salvare i rondoni, capire il clima: uno studio europeo nei centri di recupero&lt;/h2&gt;
 &lt;p&gt;Se il tuo centro raccoglie dati sui rondoni, saremmo molto interessati a collaborare. Per favore, compila il nostro breve questionario per aiutarci a mappare i dati disponibili e a costruire questa rete.&lt;/p&gt;
@@ -88,9 +88,9 @@
     
     <item>
       <title>Stress termico nei rondoni maggiori — dai pulli alle conseguenze lungo la vita</title>
-      <link>/it/project/heat-stress/</link>
+      <link>https://giuliamasoero.github.io/it/project/heat-stress/</link>
       <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>/it/project/heat-stress/</guid>
+      <guid>https://giuliamasoero.github.io/it/project/heat-stress/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;In che modo gli eventi meteorologici estremi plasmano la vita dei rondoni maggiori, dall&amp;rsquo;incubazione all&amp;rsquo;età adulta — e attraverso le generazioni?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;L&amp;rsquo;attività umana sta rendendo più frequenti e più intensi gli eventi climatici estremi: ondate di calore, ondate di freddo, precipitazioni intense e siccità. I vertebrati endotermi (uccelli e mammiferi) mantengono la temperatura corporea entro un intervallo ottimale ristretto, e le temperature estreme nelle prime fasi di vita possono avere conseguenze durature su crescita, fisiologia, comportamento e storia di vita. Eppure sappiamo ancora sorprendentemente poco su &lt;strong&gt;quali condizioni termiche stressino davvero i pulli selvatici, quali siano i meccanismi fisiologici sottostanti, e come queste esperienze precoci si propaghino lungo la vita adulta e attraverso le generazioni&lt;/strong&gt;.&lt;/p&gt;
@@ -101,7 +101,7 @@
 &lt;ul&gt;
 &lt;li&gt;Ondate di calore e di freddo sono cambiate drasticamente per frequenza e intensità in Europa dagli anni &amp;lsquo;50, con un aumento marcato delle ondate di calore osservate nelle nostre colonie di studio.&lt;/li&gt;
 &lt;li&gt;Le dimensioni corporee dei pulli e la velocità di crescita sono aumentate in modo significativo tra il 1999 e oggi, in parallelo con l&amp;rsquo;aumento delle temperature di giugno-luglio; recenti analisi di genetica quantitativa suggeriscono che questi cambiamenti non sono solo fenotipici ma anche genetici.&lt;/li&gt;
-&lt;li&gt;I centri di recupero della fauna selvatica segnalano regolarmente improvvisi picchi nei ricoveri di pulli di rondone durante le ondate di calore e altri eventi estremi — un&amp;rsquo;osservazione che ha motivato il questionario europeo &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;I centri di recupero della fauna selvatica segnalano regolarmente improvvisi picchi nei ricoveri di pulli di rondone durante le ondate di calore e altri eventi estremi — un&amp;rsquo;osservazione che ha motivato il questionario europeo &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;Dati pilota raccolti nelle nostre colonie nel 2025 mostrano che &lt;strong&gt;i segni comportamentali di stress termico nei pulli (panting, apertura delle ali) iniziano a temperature del nido già di 27 °C&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;Analisi preliminari non pubblicate indicano effetti avversi delle ondate di calore durante l&amp;rsquo;incubazione su tasso di schiusa e di involo, oltre che sulle dimensioni a 50 giorni di età. Negli adulti, la funzione mitocondriale diminuisce con l&amp;rsquo;aumentare della temperatura, suggerendo deficit energetici che potrebbero compromettere termoregolazione, crescita e sopravvivenza.&lt;/li&gt;
 &lt;/ul&gt;
@@ -119,7 +119,7 @@
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;prospettive-future&#34;&gt;Prospettive future&lt;/h3&gt;
 &lt;p&gt;L&amp;rsquo;impianto è pensato per essere &lt;strong&gt;ampiamente scalabile e trasferibile&lt;/strong&gt;: il rondone maggiore è una specie sinantropica che condivide gli edifici con gli esseri umani in tutta Europa, quindi le indicazioni ottenute da questo sistema possono essere confrontate ed estese ad altri vertebrati urbani esposti allo stesso stress termico crescente. A più lungo termine, il progetto mira a integrare evidenze sperimentali, longitudinali e demografiche in previsioni meccanicistiche e trasferibili su come gli endotermi affronteranno — e si adatteranno a — un clima sempre più volatile.&lt;/p&gt;
-&lt;p&gt;Il lavoro è inoltre direttamente collegato al &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;questionario europeo per i centri di recupero&lt;/a&gt;, che usa i dati dei centri di recupero della fauna selvatica per cogliere, su scala continentale, l&amp;rsquo;impronta delle ondate di calore sui giovani rondoni.&lt;/p&gt;
+&lt;p&gt;Il lavoro è inoltre direttamente collegato al &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;questionario europeo per i centri di recupero&lt;/a&gt;, che usa i dati dei centri di recupero della fauna selvatica per cogliere, su scala continentale, l&amp;rsquo;impronta delle ondate di calore sui giovani rondoni.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaboratori&#34;&gt;Collaboratori&lt;/h3&gt;
 &lt;ul&gt;
@@ -138,15 +138,15 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Questa pagina riassume la linea di ricerca integrativa sullo stress termico nei rondoni maggiori che sto costruendo. È collegata al progetto &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt; e alle analisi in corso su crescita e cambiamenti di dimensione corporea sviluppate durante la mia &lt;a href=&#34;/it/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Questa pagina riassume la linea di ricerca integrativa sullo stress termico nei rondoni maggiori che sto costruendo. È collegata al progetto &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt; e alle analisi in corso su crescita e cambiamenti di dimensione corporea sviluppate durante la mia &lt;a href=&#34;https://giuliamasoero.github.io/it/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Ripetibilità ed ereditabilità dei tratti migratori nei rondoni maggiori</title>
-      <link>/it/project/migratory-traits/</link>
+      <link>https://giuliamasoero.github.io/it/project/migratory-traits/</link>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
-      <guid>/it/project/migratory-traits/</guid>
+      <guid>https://giuliamasoero.github.io/it/project/migratory-traits/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Con quale flessibilità i rondoni maggiori (&lt;em&gt;Tachymarptis melba&lt;/em&gt;) riescono ad adattare il loro comportamento migratorio a un ambiente in cambiamento?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;La migrazione è uno dei fenotipi più spettacolari della biologia dei vertebrati — e uno dei più sensibili al cambiamento globale. Per prevedere come gli uccelli migratori risponderanno al cambiamento climatico, dobbiamo sapere con quale flessibilità i singoli individui possono modificare la propria migrazione di anno in anno (&lt;strong&gt;ripetibilità&lt;/strong&gt;) e quanto della variazione tra individui abbia una base genetica su cui può agire la selezione (&lt;strong&gt;ereditabilità&lt;/strong&gt;). Per la maggior parte delle specie selvatiche, entrambe queste grandezze sono ancora poco conosciute.&lt;/p&gt;
@@ -193,9 +193,9 @@
     
     <item>
       <title>Cambiamenti nelle dimensioni e nella forma del rondone maggiore</title>
-      <link>/it/project/marie-curie/</link>
+      <link>https://giuliamasoero.github.io/it/project/marie-curie/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/it/project/marie-curie/</guid>
+      <guid>https://giuliamasoero.github.io/it/project/marie-curie/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Effetti del cambiamento climatico sulle dimensioni corporee in età adulta: verso un approccio integrato per comprenderne i meccanismi, le conseguenze lungo l&amp;rsquo;arco della vita e per migliorare la nostra capacità predittiva&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Finanziamento&lt;/strong&gt;: Questo progetto ha ricevuto finanziamenti dal programma di ricerca e innovazione Horizon 2020 dell&amp;rsquo;Unione Europea nell&amp;rsquo;ambito della Marie Skłodowska-Curie grant agreement n. 101025938, nome progetto CLIMGROWTH. &lt;a href=&#34;https://cordis.europa.eu/project/id/101025938&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Pagina ufficiale del progetto&lt;/a&gt;.&lt;/p&gt;
@@ -220,7 +220,7 @@
                /it/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp 400w,
                /it/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_3fc55b7bfc8e924a9589eb5bc8ab1b4a.webp 760w,
                /it/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/it/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/it/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
                width=&#34;200px&#34;
                height=&#34;507&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -271,7 +271,7 @@
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp 400w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_5431334ce2c09b4c6e0fc5c01cdebcdd.webp 760w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
                width=&#34;400px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -300,8 +300,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -309,8 +309,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -318,8 +318,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -327,8 +327,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -336,8 +336,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -360,7 +360,7 @@
 
 
 &lt;video controls  &gt;
-  &lt;source src=&#34;/it/project/marie-curie/video.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://giuliamasoero.github.io/media/swift-colony.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaboratori&#34;&gt;Collaboratori&lt;/h3&gt;
@@ -372,9 +372,9 @@
     
     <item>
       <title>Accumulo di cibo in un predatore aviario sotto limitazione alimentare e cambiamento climatico</title>
-      <link>/it/project/phd/</link>
+      <link>https://giuliamasoero.github.io/it/project/phd/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/it/project/phd/</guid>
+      <guid>https://giuliamasoero.github.io/it/project/phd/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Tesi di dottorato&lt;/strong&gt;: &lt;a href=&#34;https://www.utupub.fi/handle/10024/150424&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;LINK&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Finanziamento&lt;/strong&gt;: University of Turku Graduate School (gennaio 2017 – dicembre 2020)&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -433,8 +433,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/20200603_131327.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -442,8 +442,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -451,8 +451,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -460,8 +460,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_AdF_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -469,8 +469,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_nest_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -478,8 +478,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_02.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -487,8 +487,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_bird_03.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -496,8 +496,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -505,8 +505,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -514,8 +514,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -534,15 +534,15 @@
     
     <item>
       <title>Questionario rondoni ora in 23 lingue</title>
-      <link>/it/post/rescue-swifts-new-languages/</link>
+      <link>https://giuliamasoero.github.io/it/post/rescue-swifts-new-languages/</link>
       <pubDate>Sat, 23 May 2026 09:00:00 +0000</pubDate>
-      <guid>/it/post/rescue-swifts-new-languages/</guid>
-      <description>&lt;p&gt;🌍 Grande novità! Il &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;questionario europeo per i centri di recupero&lt;/a&gt; sui rondoni e gli eventi meteo estremi è ora disponibile in &lt;strong&gt;23 lingue&lt;/strong&gt; — 18 nuove aggiunte alle 5 originali.&lt;/p&gt;
+      <guid>https://giuliamasoero.github.io/it/post/rescue-swifts-new-languages/</guid>
+      <description>&lt;p&gt;🌍 Grande novità! Il &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;questionario europeo per i centri di recupero&lt;/a&gt; sui rondoni e gli eventi meteo estremi è ora disponibile in &lt;strong&gt;23 lingue&lt;/strong&gt; — 18 nuove aggiunte alle 5 originali.&lt;/p&gt;
 &lt;h3 id=&#34;perché-così-tante-lingue&#34;&gt;Perché così tante lingue&lt;/h3&gt;
 &lt;p&gt;I centri di recupero della fauna selvatica sono distribuiti in tutto il continente e spesso gestiti da volontari che potrebbero non essere a proprio agio nel compilare un modulo lungo in inglese. Per rendere la partecipazione il più semplice possibile, abbiamo preparato traduzioni automatiche della versione originale inglese che coprono la maggior parte delle principali lingue europee — dal bulgaro all&amp;rsquo;ucraino, passando per greco, polacco, portoghese e turco.&lt;/p&gt;
 &lt;h3 id=&#34;come-usarle&#34;&gt;Come usarle&lt;/h3&gt;
 &lt;p&gt;Le versioni preparate con madrelingua (inglese, italiano, tedesco, spagnolo, francese) restano le più accurate ed è preferibile usarle se conosci la lingua. Le 18 nuove versioni sono &lt;strong&gt;traduzioni automatiche&lt;/strong&gt;: il significato è preservato, ma alcune formulazioni potrebbero suonare un po&amp;rsquo; strane. Se qualcosa non è chiaro, scrivici a &lt;strong&gt;&lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/strong&gt; e ti aiutiamo.&lt;/p&gt;
-&lt;p&gt;🔗 Scegli la tua lingua nella pagina del progetto: &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;🔗 Scegli la tua lingua nella pagina del progetto: &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;aiutaci-a-diffondere&#34;&gt;Aiutaci a diffondere&lt;/h3&gt;
 &lt;p&gt;Se conosci centri di recupero della fauna selvatica in paesi che non abbiamo ancora raggiunto — o puoi condividere il link nella tua comunità locale — fa davvero la differenza. Più centri partecipano, meglio possiamo documentare l&amp;rsquo;impatto delle ondate di calore e degli eventi meteo estremi sulle popolazioni europee di rondone.&lt;/p&gt;
 &lt;p&gt;✉️ Contatto: &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/p&gt;
@@ -551,9 +551,9 @@
     
     <item>
       <title>Lanciato un questionario europeo per i centri di recupero della fauna selvatica</title>
-      <link>/it/post/rescue-swifts-survey-launch/</link>
+      <link>https://giuliamasoero.github.io/it/post/rescue-swifts-survey-launch/</link>
       <pubDate>Fri, 15 May 2026 09:00:00 +0000</pubDate>
-      <guid>/it/post/rescue-swifts-survey-launch/</guid>
+      <guid>https://giuliamasoero.github.io/it/post/rescue-swifts-survey-launch/</guid>
       <description>&lt;p&gt;📣 Stiamo lanciando un &lt;strong&gt;questionario europeo per i centri di recupero della fauna selvatica&lt;/strong&gt;, per valutare come le ondate di calore e gli eventi meteorologici estremi impattino sui pulli di rondone, usando dati di ricovero su larga scala.&lt;/p&gt;
 &lt;p&gt;Negli ultimi anni, i centri di recupero hanno segnalato picchi improvvisi nel numero di pulli e giovani ricoverati durante le ondate di calore e altri eventi estremi. Questi pattern restano però poco quantificati su scala spaziale ampia — ed è esattamente qui che i centri di recupero possono diventare alleati unici per l&amp;rsquo;ecologia e la conservazione.&lt;/p&gt;
 &lt;p&gt;Il progetto si concentra sul &lt;strong&gt;rondone comune (&lt;em&gt;Apus apus&lt;/em&gt;)&lt;/strong&gt;, il &lt;strong&gt;rondone pallido (&lt;em&gt;Apus pallidus&lt;/em&gt;)&lt;/strong&gt; e il &lt;strong&gt;rondone maggiore (&lt;em&gt;Tachymarptis melba&lt;/em&gt;)&lt;/strong&gt;. Combinando i dati di recupero con informazioni climatiche ad alta risoluzione, vogliamo svelare i meccanismi che legano gli eventi meteo estremi al rischio di mortalità nei giovani rondoni — e fornire raccomandazioni basate sull&amp;rsquo;evidenza per la conservazione delle colonie riproduttive.&lt;/p&gt;
@@ -564,16 +564,16 @@
 &lt;p&gt;&lt;strong&gt;Traduzioni automatiche&lt;/strong&gt; della versione originale inglese (alcune formulazioni potrebbero non essere perfette — se qualcosa non è chiaro, scrivici a &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;):&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScZt3P0LTUAlfFd8MBbUUBTYnkRUnILYttyEubBh-DKDyi1Xw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bulgaro&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeWw3QwWWWnchjqj1am081PE5QjpLnG0Un9oThKu3i86cRMeQ/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ceco&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSdHDM4KqzwBnOI170uXAioez8T7YsxSxb4dHpfMO-kBLYSO1g/viewform?usp=header&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Croato&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeH84RG8gh9wUtWy0UqB3AEPmhCUSIkjMV3Q_33QtFyaBaBXA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Danese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfQkNNIWpJlzUGMHDsH3sXikWVOXyu479i-RxdzTP0bCXO7cA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Finlandese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSd5DPqpItz7TDxSktXt4zPEObiS1G-HTumvb46Q2bEXc7YTXg/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Greco&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfIsF7N_nfUoNg1ivB8dEdvGwQq_5gtTgMlMM5PODOvgjS_EA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Norvegese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSd8GwWY20z1EoADaiPcgYBUcXjl2dTRbD85I-yMGyWk6nF4rw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Olandese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSe7HZj8WliNno89SO2aoU_EK_BeeqIA2mLB7SCDnTX6fXos5g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Polacco&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSe1IGKnT-7mhCBmw39wEpU5IAZof1f7UyeBzS9vyK-ay5gTRw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Portoghese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScICtmL7Cp6tChA0PNKNG3p27Apm5dF98FYnLTXpZi2SaOfhg/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rumeno&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeraZIltFoYQkIzMv9M3DNdMD_CDrlgEkUN10fa0TLcNC0-2g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Serbo&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSdHOqsP84MY12GzYfCQV7wzHdJuaQ9JIVfa4G_0PpvCnx_N8g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slovacco&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSf7o2iIHXd8sXsFfS3wHpIsI-q3ZlC--Q5m1SMA5MTntH-O3Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sloveno&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfWnDutFhXhF7WYwa4xOxEUDdhZaTU4MmYeT5IsRetw0D083Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Svedese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScXt7mhA91UCU4e8nLJ3ccZ2hISMhnTmIIJU1t3LpCDcIuR1Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Turco&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfqD4tNTySucJTiVx5XDtGu62_AXdYNWlSfi9sYX7bvK7FcAw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ucraino&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSc9DzikObSllWBNs_sMvkIHh8bWj8FA4T9mkd7vO606eu_pBw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ungherese&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Aiutaci, per favore, condividendolo il più possibile!&lt;/p&gt;
-&lt;p&gt;🔗 Descrizione completa del progetto: &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;🔗 Descrizione completa del progetto: &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;✉️ Contatto: &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Talk e conferenze</title>
-      <link>/it/other/talks/</link>
+      <link>https://giuliamasoero.github.io/it/other/talks/</link>
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>/it/other/talks/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/talks/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sintesi&lt;/strong&gt;: 17 presentazioni a 10 congressi in 6 paesi (2013–2025), di cui 10 orali (compresa 1 su invito), 6 poster e 1 speed talk. Inoltre 12 talk su invito (7 seminari, 1 relatrice invitata in conferenza, 4 presentazioni divulgative su invito) in 5 paesi.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -631,33 +631,33 @@
     
     <item>
       <title>Intervista a Rai Radio3 Scienza</title>
-      <link>/it/post/rai-radio3-interview-2026/</link>
+      <link>https://giuliamasoero.github.io/it/post/rai-radio3-interview-2026/</link>
       <pubDate>Mon, 05 Jan 2026 10:00:00 +0000</pubDate>
-      <guid>/it/post/rai-radio3-interview-2026/</guid>
+      <guid>https://giuliamasoero.github.io/it/post/rai-radio3-interview-2026/</guid>
       <description>&lt;p&gt;Il 5 gennaio 2026 sono stata ospite di &lt;strong&gt;Rai Radio3 Scienza&lt;/strong&gt; — la trasmissione scientifica della radio pubblica italiana — per parlare di cambiamento climatico e rondoni maggiori (&lt;em&gt;Tachymarptis melba&lt;/em&gt;): come le ondate di calore e gli eventi meteorologici estremi influiscono sui pulli, cosa ci raccontano i dataset a lungo termine e perché i centri di recupero della fauna selvatica sono alleati inattesi e potenti per tracciare questi effetti.&lt;/p&gt;
 &lt;p&gt;🎧 Ascolta la puntata completa: &lt;a href=&#34;https://www.raiplaysound.it/audio/2026/01/Radio3-Scienza-del-05012026-f66008f7-c688-4466-8e6e-c526084eee3f.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rai Radio3 Scienza, 05/01/2026&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Se il tuo centro di recupero della fauna selvatica raccoglie dati sui rondoni, considera la possibilità di unirti al progetto &lt;a href=&#34;/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt; — stiamo costruendo una collaborazione europea.&lt;/p&gt;
+&lt;p&gt;Se il tuo centro di recupero della fauna selvatica raccoglie dati sui rondoni, considera la possibilità di unirti al progetto &lt;a href=&#34;https://giuliamasoero.github.io/it/project/rescue-swifts/&#34;&gt;Salvare i rondoni, capire il clima&lt;/a&gt; — stiamo costruendo una collaborazione europea.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Non tutti rimpiccioliscono: i topini stanno diventando più grandi</title>
-      <link>/it/post/sand-martin-ibis-2025/</link>
+      <link>https://giuliamasoero.github.io/it/post/sand-martin-ibis-2025/</link>
       <pubDate>Wed, 15 Oct 2025 09:00:00 +0000</pubDate>
-      <guid>/it/post/sand-martin-ibis-2025/</guid>
+      <guid>https://giuliamasoero.github.io/it/post/sand-martin-ibis-2025/</guid>
       <description>&lt;p&gt;Molte specie di uccelli stanno diventando più piccole con il riscaldamento del clima — ma non tutte.&lt;/p&gt;
 &lt;p&gt;Nel nostro nuovo articolo su &lt;strong&gt;&lt;em&gt;Ibis&lt;/em&gt;&lt;/strong&gt;, io e Aldo Tamietti mostriamo che una popolazione di topino (&lt;em&gt;Riparia riparia&lt;/em&gt;) nidificante nell&amp;rsquo;Italia nord-occidentale è, lungo oltre due decenni di monitoraggio standardizzato, &lt;strong&gt;aumentata&lt;/strong&gt; sia in massa corporea sia in lunghezza dell&amp;rsquo;ala. L&amp;rsquo;esatto opposto del diffuso pattern degli &amp;ldquo;uccelli che rimpiccioliscono&amp;rdquo;.&lt;/p&gt;
 &lt;p&gt;Il risultato ci ricorda che il quadro globale si compone di storie locali molto diverse tra loro, e che i dataset a lungo termine e standardizzati — spesso mantenuti da inanellatori e piccole stazioni ornitologiche — sono essenziali per distinguere queste storie dal rumore di fondo.&lt;/p&gt;
 &lt;p&gt;🔗 Leggi l&amp;rsquo;articolo: &lt;a href=&#34;https://doi.org/10.1111/ibi.70020&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Masoero &amp;amp; Tamietti (2025), &lt;em&gt;Ibis&lt;/em&gt;, DOI 10.1111/ibi.70020&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Dati e script di analisi archiviati sull&amp;rsquo;&lt;a href=&#34;/it/open_science/&#34;&gt;Open Science Framework&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Dati e script di analisi archiviati sull&amp;rsquo;&lt;a href=&#34;https://giuliamasoero.github.io/it/open_science/&#34;&gt;Open Science Framework&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Altre attività</title>
-      <link>/it/other/other_activities/</link>
+      <link>https://giuliamasoero.github.io/it/other/other_activities/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/other_activities/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/other_activities/</guid>
       <description>&lt;p&gt;Alcune delle altre attività in cui sono (o sono stata) coinvolta!&lt;/p&gt;
 &lt;h3 id=&#34;ruoli-editoriali&#34;&gt;Ruoli editoriali&lt;/h3&gt;
 &lt;ul&gt;
@@ -701,7 +701,7 @@
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp 400w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_8c64331675968929d21f5c9e873d9c13.webp 760w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
                width=&#34;200px&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -747,7 +747,7 @@
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp 400w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_3568ada4d2c634b1de2307f4c6b6ffb9.webp 760w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -774,7 +774,7 @@
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp 400w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_c367f3fdc24ad092e6bc907d9a57d8f1.webp 760w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -801,7 +801,7 @@
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp 400w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_368df4543d6a11bff919dd20c46e33cf.webp 760w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
                width=&#34;100px&#34;
                height=&#34;192&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -835,7 +835,7 @@
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp 400w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_4ce3fc88c46ed37c9afcfdf34bb16b93.webp 760w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
                width=&#34;760&#34;
                height=&#34;428&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -848,9 +848,9 @@
     
     <item>
       <title>Collaborazioni</title>
-      <link>/it/collaborations/</link>
+      <link>https://giuliamasoero.github.io/it/collaborations/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/collaborations/</guid>
+      <guid>https://giuliamasoero.github.io/it/collaborations/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;a href=&#34;https://giuliamasoero.github.io/it/project/marie-curie&#34;&gt;
 &lt;img src=&#34;projectAM_round2.png&#34; width=&#34;100px&#34; alt=&#34;Illustrazione del progetto sul rondone maggiore (opera di Martina Cadin)&#34; style=&#34;float:left;margin:-10px 20px&#34;&gt;&lt;/a&gt;&lt;/p&gt;
@@ -869,7 +869,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;Vedi il progetto &lt;a href=&#34;/it/project/marie-curie/&#34;&gt;qui&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Vedi il progetto &lt;a href=&#34;https://giuliamasoero.github.io/it/project/marie-curie/&#34;&gt;qui&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h2 id=&#34;stress-termico-durante-la-crescita&#34;&gt;Stress termico durante la crescita&lt;/h2&gt;
@@ -906,9 +906,9 @@
     
     <item>
       <title>Didattica e supervisione</title>
-      <link>/it/teaching/</link>
+      <link>https://giuliamasoero.github.io/it/teaching/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/teaching/</guid>
+      <guid>https://giuliamasoero.github.io/it/teaching/</guid>
       <description>&lt;h2 id=&#34;esperienza-didattica&#34;&gt;Esperienza didattica&lt;/h2&gt;
 &lt;h3 id=&#34;corsi-a-responsabilità-autonoma&#34;&gt;Corsi a responsabilità autonoma&lt;/h3&gt;
 &lt;ul&gt;
@@ -980,9 +980,9 @@
     
     <item>
       <title>Finanziamenti, grant e premi</title>
-      <link>/it/other/funding/</link>
+      <link>https://giuliamasoero.github.io/it/other/funding/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/funding/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/funding/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h3 id=&#34;finanziamenti-di-ricerca-come-principal-investigator&#34;&gt;Finanziamenti di ricerca (come Principal Investigator)&lt;/h3&gt;
 &lt;ul&gt;
@@ -1014,7 +1014,7 @@
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp 400w,
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_384a142cbaa4a8fcbb89d3d5ca4a58a0.webp 760w,
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp&#34;
                width=&#34;180px&#34;
                height=&#34;358&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1043,9 +1043,9 @@
     
     <item>
       <title>Sui media</title>
-      <link>/it/other/media/</link>
+      <link>https://giuliamasoero.github.io/it/other/media/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/media/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/media/</guid>
       <description>&lt;p&gt;Qui puoi vedere l&amp;rsquo;impatto che la mia ricerca o alcuni dei miei articoli hanno avuto sui media.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h2 id=&#34;apparizioni-recenti&#34;&gt;Apparizioni recenti&lt;/h2&gt;
@@ -1107,17 +1107,17 @@
     
     <item>
       <title></title>
-      <link>/it/contact/</link>
+      <link>https://giuliamasoero.github.io/it/contact/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/it/contact/</guid>
+      <guid>https://giuliamasoero.github.io/it/contact/</guid>
       <description></description>
     </item>
     
     <item>
       <title></title>
-      <link>/it/home/</link>
+      <link>https://giuliamasoero.github.io/it/home/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/it/home/</guid>
+      <guid>https://giuliamasoero.github.io/it/home/</guid>
       <description></description>
     </item>
     

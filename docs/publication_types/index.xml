@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Publication_types | Giulia Masoero</title>
-    <link>/publication_types/</link>
-      <atom:link href="/publication_types/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/publication_types/</link>
+      <atom:link href="https://giuliamasoero.github.io/publication_types/index.xml" rel="self" type="application/rss+xml" />
     <description>Publication_types</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Giulia Masoero</copyright>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Publication_types</title>
-      <link>/publication_types/</link>
+      <link>https://giuliamasoero.github.io/publication_types/</link>
     </image>
     
   </channel>

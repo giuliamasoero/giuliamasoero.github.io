@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Giulia Masoero</title>
-    <link>/</link>
-      <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/</link>
+      <atom:link href="https://giuliamasoero.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Giulia Masoero</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Giulia Masoero</copyright><lastBuildDate>Sat, 23 May 2026 09:00:00 +0000</lastBuildDate>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Giulia Masoero</title>
-      <link>/</link>
+      <link>https://giuliamasoero.github.io/</link>
     </image>
     
     <item>
       <title>Saving swifts, understanding climate</title>
-      <link>/project/rescue-swifts/</link>
+      <link>https://giuliamasoero.github.io/project/rescue-swifts/</link>
       <pubDate>Sat, 02 May 2026 00:00:00 +0000</pubDate>
-      <guid>/project/rescue-swifts/</guid>
+      <guid>https://giuliamasoero.github.io/project/rescue-swifts/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h2 id=&#34;saving-swifts-understanding-climate-a-europe-wide-rescue-centre-study&#34;&gt;Saving swifts, understanding climate: a Europe-wide rescue centre study&lt;/h2&gt;
 &lt;p&gt;If your centre collects data on swifts, we would be very interested in collaborating. Please complete our short survey to help us map available data and build this network.&lt;/p&gt;
@@ -88,9 +88,9 @@
     
     <item>
       <title>Heat stress in Alpine swifts — from nestlings to lifetime fitness</title>
-      <link>/project/heat-stress/</link>
+      <link>https://giuliamasoero.github.io/project/heat-stress/</link>
       <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>/project/heat-stress/</guid>
+      <guid>https://giuliamasoero.github.io/project/heat-stress/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;How do extreme weather events shape the lives of Alpine swifts, from incubation to old age — and across generations?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Human activities are driving more frequent and more intense extreme climatic events: heatwaves, cold spells, heavy precipitation and droughts. Endothermic vertebrates (birds and mammals) maintain their body temperature within a narrow optimal range, and extreme temperatures during early life can have lasting consequences on growth, physiology, behaviour and life history. Yet we still know surprisingly little about &lt;strong&gt;what thermal conditions actually stress wild nestlings, what the underlying physiological mechanisms are, and how these early-life experiences echo through adult life and across generations&lt;/strong&gt;.&lt;/p&gt;
@@ -101,7 +101,7 @@
 &lt;ul&gt;
 &lt;li&gt;Heatwaves and cold spells have changed dramatically in frequency and intensity across Europe since the 1950s, with a steep increase in the number of heatwaves observed at our study colonies.&lt;/li&gt;
 &lt;li&gt;Nestling body size and growth rate have significantly accelerated between 1999 and the present, coinciding with rising June–July temperatures, and recent quantitative-genetic analyses suggest that these changes are not only phenotypic but also genetic.&lt;/li&gt;
-&lt;li&gt;Wildlife rescue centres routinely report sudden spikes in the number of swift nestlings admitted during heatwaves and other extreme events — an observation that motivated the &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; Europe-wide survey.&lt;/li&gt;
+&lt;li&gt;Wildlife rescue centres routinely report sudden spikes in the number of swift nestlings admitted during heatwaves and other extreme events — an observation that motivated the &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; Europe-wide survey.&lt;/li&gt;
 &lt;li&gt;Pilot data collected at our colonies in 2025 show that &lt;strong&gt;behavioural signs of heat stress in developing nestlings (panting, wing-spreading) start at nest temperatures as low as 27°C&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;Preliminary unpublished analyses indicate adverse effects of heatwaves during incubation on hatching and fledging success, as well as on body size at 50 days of age. In adults, mitochondrial function decreases with increasing temperature, suggesting energy deficits that may impair thermoregulation, growth and survival.&lt;/li&gt;
 &lt;/ul&gt;
@@ -119,7 +119,7 @@
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;future-perspectives&#34;&gt;Future perspectives&lt;/h3&gt;
 &lt;p&gt;The framework is designed to be &lt;strong&gt;broadly scalable and transferable&lt;/strong&gt;: the Alpine swift is a synanthropic species sharing buildings with humans across Europe, so insights from this system can be compared to and extended to other urban-dwelling vertebrates facing the same intensifying thermal stress. In the longer term, the project aims to integrate experimental, longitudinal and demographic evidence into mechanistic, transferable predictions of how endotherms will cope with — and adapt to — an increasingly volatile climate.&lt;/p&gt;
-&lt;p&gt;This work also connects directly to my &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt;, which leverages data from wildlife rescue centres to detect the population-level signature of heatwaves on swift fledglings at the continental scale.&lt;/p&gt;
+&lt;p&gt;This work also connects directly to my &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt;, which leverages data from wildlife rescue centres to detect the population-level signature of heatwaves on swift fledglings at the continental scale.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaborators&#34;&gt;Collaborators&lt;/h3&gt;
 &lt;ul&gt;
@@ -138,15 +138,15 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;This page summarises the integrative research line on heat stress in Alpine swifts that I am currently building. It is connected to the &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project and to the ongoing analyses of growth and body-size change developed during my &lt;a href=&#34;/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;This page summarises the integrative research line on heat stress in Alpine swifts that I am currently building. It is connected to the &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project and to the ongoing analyses of growth and body-size change developed during my &lt;a href=&#34;https://giuliamasoero.github.io/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Repeatability and heritability of migratory traits in Alpine swifts</title>
-      <link>/project/migratory-traits/</link>
+      <link>https://giuliamasoero.github.io/project/migratory-traits/</link>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
-      <guid>/project/migratory-traits/</guid>
+      <guid>https://giuliamasoero.github.io/project/migratory-traits/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;How flexibly can Alpine swifts (&lt;em&gt;Tachymarptis melba&lt;/em&gt;) adjust their migration behaviour to a changing environment?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Migration is one of the most spectacular phenotypes in vertebrate biology — and one of the most sensitive to global change. To predict how migratory birds will cope with climate change, we need to know how flexibly individuals can adjust their migration from year to year (&lt;strong&gt;repeatability&lt;/strong&gt;), and how much of the among-individual variation has a genetic basis on which selection can act (&lt;strong&gt;heritability&lt;/strong&gt;). For most wild species, both quantities remain very poorly known.&lt;/p&gt;
@@ -193,9 +193,9 @@
     
     <item>
       <title>Changes in Alpine swifts&#39; body size and shape</title>
-      <link>/project/marie-curie/</link>
+      <link>https://giuliamasoero.github.io/project/marie-curie/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/project/marie-curie/</guid>
+      <guid>https://giuliamasoero.github.io/project/marie-curie/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Effects of climate change on adult body size: Towards an integrative approach to understand the underlying mechanisms, the consequences across the lifespan, and improve our predictive ability&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Funding&lt;/strong&gt;: This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No 101025938, project name CLIMGROWTH. Link to the official page &lt;a href=&#34;https://cordis.europa.eu/project/id/101025938&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;official page&lt;/a&gt;&lt;/p&gt;
@@ -220,7 +220,7 @@
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp 400w,
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_3fc55b7bfc8e924a9589eb5bc8ab1b4a.webp 760w,
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
                width=&#34;200px&#34;
                height=&#34;507&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -271,7 +271,7 @@
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp 400w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_5431334ce2c09b4c6e0fc5c01cdebcdd.webp 760w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
                width=&#34;400px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -301,8 +301,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -310,8 +310,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -319,8 +319,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -328,8 +328,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -337,8 +337,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -361,7 +361,7 @@
 
 
 &lt;video controls  &gt;
-  &lt;source src=&#34;/project/marie-curie/video.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://giuliamasoero.github.io/media/swift-colony.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaborators&#34;&gt;Collaborators&lt;/h3&gt;
@@ -373,9 +373,9 @@
     
     <item>
       <title>Food hoarding of an avian predator under food limitation and climate change</title>
-      <link>/project/phd/</link>
+      <link>https://giuliamasoero.github.io/project/phd/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/project/phd/</guid>
+      <guid>https://giuliamasoero.github.io/project/phd/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Ph.D. thesis&lt;/strong&gt;: &lt;a href=&#34;https://www.utupub.fi/handle/10024/150424 &#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;LINK &lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Funding&lt;/strong&gt;: University of Turku Graduate School (January 2017 - December 2020)&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -434,8 +434,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/20200603_131327.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -443,8 +443,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -452,8 +452,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -461,8 +461,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_AdF_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -470,8 +470,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_nest_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -479,8 +479,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_02.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -488,8 +488,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_bird_03.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -497,8 +497,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -506,8 +506,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -515,8 +515,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -534,105 +534,10 @@
     </item>
     
     <item>
-      <title>Python basics</title>
-      <link>/courses/example/python/</link>
-      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>/courses/example/python/</guid>
-      <description>&lt;p&gt;Build a foundation in Python.&lt;/p&gt;
-&lt;p&gt;
-  &lt;i class=&#34;fas fa-clock  pr-1 fa-fw&#34;&gt;&lt;/i&gt; 1-2 hours per week, for 8 weeks&lt;/p&gt;
-&lt;h2 id=&#34;learn&#34;&gt;Learn&lt;/h2&gt;
-
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://www.youtube.com/embed/rfscVS0vtbw&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-
-&lt;h2 id=&#34;quiz&#34;&gt;Quiz&lt;/h2&gt;
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-2&#34;&gt;
-  &lt;summary&gt;What is the difference between lists and tuples?&lt;/summary&gt;
-  &lt;p&gt;&lt;p&gt;Lists&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Lists are mutable - they can be changed&lt;/li&gt;
-&lt;li&gt;Slower than tuples&lt;/li&gt;
-&lt;li&gt;Syntax: &lt;code&gt;a_list = [1, 2.0, &#39;Hello world&#39;]&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Tuples&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Tuples are immutable - they can&amp;rsquo;t be changed&lt;/li&gt;
-&lt;li&gt;Tuples are faster than lists&lt;/li&gt;
-&lt;li&gt;Syntax: &lt;code&gt;a_tuple = (1, 2.0, &#39;Hello world&#39;)&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/p&gt;
-&lt;/details&gt;
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-3&#34;&gt;
-  &lt;summary&gt;Is Python case-sensitive?&lt;/summary&gt;
-  &lt;p&gt;Yes&lt;/p&gt;
-&lt;/details&gt;</description>
-    </item>
-    
-    <item>
-      <title>Visualization</title>
-      <link>/courses/example/visualization/</link>
-      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>/courses/example/visualization/</guid>
-      <description>&lt;p&gt;Learn how to visualize data with Plotly.&lt;/p&gt;
-&lt;p&gt;
-  &lt;i class=&#34;fas fa-clock  pr-1 fa-fw&#34;&gt;&lt;/i&gt; 1-2 hours per week, for 8 weeks&lt;/p&gt;
-&lt;h2 id=&#34;learn&#34;&gt;Learn&lt;/h2&gt;
-
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;https://www.youtube.com/embed/hSPmj7mK6ng&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-
-&lt;h2 id=&#34;quiz&#34;&gt;Quiz&lt;/h2&gt;
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-2&#34;&gt;
-  &lt;summary&gt;When is a heatmap useful?&lt;/summary&gt;
-  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
-&lt;/details&gt;
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-3&#34;&gt;
-  &lt;summary&gt;Write Plotly code to render a bar chart&lt;/summary&gt;
-  &lt;p&gt;&lt;pre&gt;&lt;code class=&#34;language-python&#34;&gt;import plotly.express as px
-data_canada = px.data.gapminder().query(&amp;quot;country == &#39;Canada&#39;&amp;quot;)
-fig = px.bar(data_canada, x=&#39;year&#39;, y=&#39;pop&#39;)
-fig.show()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/p&gt;
-&lt;/details&gt;</description>
-    </item>
-    
-    <item>
-      <title>Statistics</title>
-      <link>/courses/example/stats/</link>
-      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>/courses/example/stats/</guid>
-      <description>&lt;p&gt;Introduction to statistics for data science.&lt;/p&gt;
-&lt;p&gt;
-  &lt;i class=&#34;fas fa-clock  pr-1 fa-fw&#34;&gt;&lt;/i&gt; 1-2 hours per week, for 8 weeks&lt;/p&gt;
-&lt;h2 id=&#34;learn&#34;&gt;Learn&lt;/h2&gt;
-&lt;p&gt;The general form of the &lt;strong&gt;normal&lt;/strong&gt; probability density function is:&lt;/p&gt;
-&lt;p&gt;$$
-f(x) = \frac{1}{\sigma \sqrt{2\pi} } e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
-$$&lt;/p&gt;
-&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    The parameter $\mu$ is the mean or expectation of the distribution.
-$\sigma$ is its standard deviation.
-The variance of the distribution is $\sigma^{2}$.
-  &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;h2 id=&#34;quiz&#34;&gt;Quiz&lt;/h2&gt;
-&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-2&#34;&gt;
-  &lt;summary&gt;What is the parameter $\mu$?&lt;/summary&gt;
-  &lt;p&gt;The parameter $\mu$ is the mean or expectation of the distribution.&lt;/p&gt;
-&lt;/details&gt;</description>
-    </item>
-    
-    <item>
       <title>Gallery</title>
-      <link>/other/gallery/</link>
+      <link>https://giuliamasoero.github.io/other/gallery/</link>
       <pubDate>Mon, 28 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/other/gallery/</guid>
+      <guid>https://giuliamasoero.github.io/other/gallery/</guid>
       <description>&lt;h2 id=&#34;fieldwork-hiking-and-other-activities&#34;&gt;Fieldwork, hiking and other activities&lt;/h2&gt;
 
 
@@ -655,8 +560,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_Finland_Box.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_Finland_Box_hu3d4829d01a5667c31a0780d1db2ccbbe_611097_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Finland_Box.jpg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Finland_Box.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Finland_Box_hu3d4829d01a5667c31a0780d1db2ccbbe_611097_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Finland_Box.jpg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -664,8 +569,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_Finland_Box2.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_Finland_Box2_hu1df62670f1aaee65b0f7a46326c07845_621755_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Finland_Box2.jpg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Finland_Box2.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Finland_Box2_hu1df62670f1aaee65b0f7a46326c07845_621755_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Finland_Box2.jpg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -673,8 +578,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_FinlandFlycatcher.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_FinlandFlycatcher_hue1de756ce90f2288fe151f757a6f2346_292615_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandFlycatcher.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandFlycatcher.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandFlycatcher_hue1de756ce90f2288fe151f757a6f2346_292615_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandFlycatcher.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -682,8 +587,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_FinlandOwl1.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_FinlandOwl1_hu9785e09b1c8ab5a045222c4d9acc791d_178733_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandOwl1.jpg&#34; width=&#34;254&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandOwl1.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandOwl1_hu9785e09b1c8ab5a045222c4d9acc791d_178733_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandOwl1.jpg&#34; width=&#34;254&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -691,8 +596,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_FinlandOwl2.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_FinlandOwl2_hu884ab1eef0cefd0bac99379add51c68c_273622_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandOwl2.jpg&#34; width=&#34;143&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandOwl2.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_FinlandOwl2_hu884ab1eef0cefd0bac99379add51c68c_273622_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_FinlandOwl2.jpg&#34; width=&#34;143&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -700,8 +605,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_Peru.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_Peru_hu2b43ff3f81abb098693b9e8fdd63a994_4772058_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Peru.jpg&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Peru.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Peru_hu2b43ff3f81abb098693b9e8fdd63a994_4772058_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Peru.jpg&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -709,8 +614,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_Peru2.JPG&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_Peru2_hu6994ec3f27685196983597d5444a1662_5925333_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Peru2.JPG&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Peru2.JPG&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Peru2_hu6994ec3f27685196983597d5444a1662_5925333_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Peru2.JPG&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -718,8 +623,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Fieldwork_Switzerland.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Fieldwork_Switzerland_hude0f06bd34b2ebd3a4a17b185b292a8f_116032_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Switzerland.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Switzerland.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Fieldwork_Switzerland_hude0f06bd34b2ebd3a4a17b185b292a8f_116032_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Fieldwork_Switzerland.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -727,8 +632,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Hiking_cogne.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Hiking_cogne_hu18cc2840b6c6c44734be484e9c0be2b3_69419_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Hiking_cogne.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Hiking_cogne.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Hiking_cogne_hu18cc2840b6c6c44734be484e9c0be2b3_69419_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Hiking_cogne.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -736,8 +641,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/Zclimbing_1.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/Zclimbing_1_hubac70a684422ee42940018333e160530_883736_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Zclimbing_1.jpeg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Zclimbing_1.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/Zclimbing_1_hubac70a684422ee42940018333e160530_883736_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Zclimbing_1.jpeg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -745,8 +650,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;/media/albums/myphoto/ZClimbing_2.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/myphoto/ZClimbing_2_hu284c071ad2238ec6d999377d2a08f7b9_5502679_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;ZClimbing_2.jpg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-myphoto&#34; href=&#34;https://giuliamasoero.github.io/media/albums/myphoto/ZClimbing_2.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/myphoto/ZClimbing_2_hu284c071ad2238ec6d999377d2a08f7b9_5502679_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;ZClimbing_2.jpg&#34; width=&#34;253&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -773,8 +678,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_1579-3.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_1579-3_hu11334a7bf7f7017fbcbc7dbeba279641_1085451_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_1579-3.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_1579-3.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_1579-3_hu11334a7bf7f7017fbcbc7dbeba279641_1085451_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_1579-3.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -782,8 +687,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_2999.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_2999_hu8ae874246ccef24c93f885da4c797e2c_3159820_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_2999.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_2999.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_2999_hu8ae874246ccef24c93f885da4c797e2c_3159820_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_2999.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -791,8 +696,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_3032.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_3032_hud9dbfeaddb9353cd04c3ec5909304e79_2792301_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3032.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3032.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3032_hud9dbfeaddb9353cd04c3ec5909304e79_2792301_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3032.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -800,8 +705,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_3302-2.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_3302-2_hu8fd405cc2ec9a593a33d5572001249aa_824334_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3302-2.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3302-2.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3302-2_hu8fd405cc2ec9a593a33d5572001249aa_824334_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3302-2.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -809,8 +714,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_3408.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_3408_hue6673df92d9cc6c63b2b74213c443596_3425533_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3408.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3408.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3408_hue6673df92d9cc6c63b2b74213c443596_3425533_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3408.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -818,8 +723,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_3995.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_3995_hu43ff99468315218f567ddf9925943668_3234851_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3995.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3995.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_3995_hu43ff99468315218f567ddf9925943668_3234851_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_3995.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -827,8 +732,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_4862.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_4862_huf3e1c8d5d9fe62370b70f4841c475577_2844742_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_4862.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_4862.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_4862_huf3e1c8d5d9fe62370b70f4841c475577_2844742_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_4862.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -836,8 +741,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_4938.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_4938_hu57ba39b316d96ff7b17a7bf895d2175a_2808535_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_4938.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_4938.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_4938_hu57ba39b316d96ff7b17a7bf895d2175a_2808535_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_4938.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -845,8 +750,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_5262.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_5262_hue08c8cf02a7b7f3f7fbe025f205bb08e_2780645_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_5262.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_5262.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_5262_hue08c8cf02a7b7f3f7fbe025f205bb08e_2780645_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_5262.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -854,8 +759,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_5651%20-%20Tangara%20schrankii%20-%20Green-And-Gold%20Tanager%20%289%29.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_hu3451604ff38f6f96cce6739d9466e811_2971280_c0f2cdccdaba3bd1b41e2285768c1b27.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_5651 - Tangara schrankii - Green-And-Gold Tanager (9).jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_5651%20-%20Tangara%20schrankii%20-%20Green-And-Gold%20Tanager%20%289%29.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_hu3451604ff38f6f96cce6739d9466e811_2971280_c0f2cdccdaba3bd1b41e2285768c1b27.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_5651 - Tangara schrankii - Green-And-Gold Tanager (9).jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -863,8 +768,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_6220.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_6220_hu2a2e895c94d4db5c51a65f8253dc6880_1339598_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_6220.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_6220.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_6220_hu2a2e895c94d4db5c51a65f8253dc6880_1339598_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_6220.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -872,8 +777,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_6387.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_6387_hu4b7a8fbfe24ab4fdf366cb99d6f108c3_3374849_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_6387.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_6387.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_6387_hu4b7a8fbfe24ab4fdf366cb99d6f108c3_3374849_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_6387.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -881,8 +786,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_7131.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_7131_hu1a0d451e107592af48490d94042b077e_2159038_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7131.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7131.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7131_hu1a0d451e107592af48490d94042b077e_2159038_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7131.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -890,8 +795,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_7252.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_7252_hu714a4db33b5a7d55e63383ed23bc5d92_3191382_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7252.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7252.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7252_hu714a4db33b5a7d55e63383ed23bc5d92_3191382_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7252.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -899,8 +804,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_7315.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_7315_hue93518130a775a75c6abc249fecc6c20_944764_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7315.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7315.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_7315_hue93518130a775a75c6abc249fecc6c20_944764_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_7315.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -908,8 +813,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/_MG_9862.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/_MG_9862_hu51777d5309cb25eeb60bd4876bb647a1_953336_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_9862.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_9862.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/_MG_9862_hu51777d5309cb25eeb60bd4876bb647a1_953336_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;_MG_9862.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -917,8 +822,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/2017-12-09%2009.27.02-3.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/2017-12-09%2009.27.02-3_hu594ce5f275fe3649e93c10471237392d_302640_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2017-12-09 09.27.02-3.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/2017-12-09%2009.27.02-3.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/2017-12-09%2009.27.02-3_hu594ce5f275fe3649e93c10471237392d_302640_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2017-12-09 09.27.02-3.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -926,8 +831,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-22.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-22_hu0a241456d7317a925756f06ea1360521_1663688_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-22.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-22.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-22_hu0a241456d7317a925756f06ea1360521_1663688_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-22.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -935,8 +840,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-28.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-28_huee8efb86a5a50c4a68595120f6a28ea1_2641548_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-28.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-28.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-28_huee8efb86a5a50c4a68595120f6a28ea1_2641548_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-28.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -944,8 +849,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-4.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-4_hu2e8e6dfb92ebdf50c5a47111a1adde06_2869361_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-4.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-4.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-4_hu2e8e6dfb92ebdf50c5a47111a1adde06_2869361_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-4.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -953,8 +858,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-5.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-5_hu19b0b6c3c113a74dab8e50ec510a4e91_2370321_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-5.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-5.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-5_hu19b0b6c3c113a74dab8e50ec510a4e91_2370321_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-5.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -962,8 +867,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-6.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-6_hu6ad0adb800b0215d7a7bae9aed6037ca_2475859_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-6.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-6.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-6_hu6ad0adb800b0215d7a7bae9aed6037ca_2475859_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-6.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -971,8 +876,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-68.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-68_hucf84f4677d9a48c2ff15e5b5e08bd774_3150211_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-68.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-68.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-68_hucf84f4677d9a48c2ff15e5b5e08bd774_3150211_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-68.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -980,8 +885,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-71.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-71_hu69f20ff275df699659d0726f29f712ae_2381451_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-71.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-71.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-71_hu69f20ff275df699659d0726f29f712ae_2381451_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-71.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -989,8 +894,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-73.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-73_hubcae77bbdab4e2d7b10fa38cb141c7f4_2857004_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-73.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-73.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-73_hubcae77bbdab4e2d7b10fa38cb141c7f4_2857004_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-73.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -998,8 +903,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Australia-1-84.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Australia-1-84_hu052128875db1d2143b773d5d88a7e64f_2682837_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-84.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-84.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Australia-1-84_hu052128875db1d2143b773d5d88a7e64f_2682837_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Australia-1-84.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -1007,8 +912,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Scozia2016-024.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Scozia2016-024_hu2a7a6403394567d68ced94607586b9b1_3807258_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-024.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-024.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-024_hu2a7a6403394567d68ced94607586b9b1_3807258_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-024.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -1016,8 +921,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Scozia2016-053.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Scozia2016-053_hua3cca07953879cf8e1f2dab414ab5d2a_2945209_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-053.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-053.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-053_hua3cca07953879cf8e1f2dab414ab5d2a_2945209_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-053.jpg&#34; width=&#34;285&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -1025,8 +930,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/Scozia2016-095.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/Scozia2016-095_hub568f8aee12e115e35320086f7161513_2704621_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-095.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-095.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/Scozia2016-095_hub568f8aee12e115e35320086f7161513_2704621_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Scozia2016-095.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -1034,8 +939,8 @@ The variance of the distribution is $\sigma^{2}$.
     
     
     
-    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;/media/albums/travels/snake.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/travels/snake_hu7a41dcc21aa844a2c6393f0cfed68479_2432513_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;snake.jpg&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-travels&#34; href=&#34;https://giuliamasoero.github.io/media/albums/travels/snake.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/travels/snake_hu7a41dcc21aa844a2c6393f0cfed68479_2432513_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;snake.jpg&#34; width=&#34;127&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -1045,33 +950,33 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Publications</title>
-      <link>/publications/</link>
+      <link>https://giuliamasoero.github.io/publications/</link>
       <pubDate>Sun, 26 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>/publications/</guid>
+      <guid>https://giuliamasoero.github.io/publications/</guid>
       <description>&lt;!-- Styling for the `p.pub` entries below, and the page width shared with the
      rest of the site, lives in layouts/partials/custom_head.html --&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;My publication list is built automatically from my &lt;a href=&#34;https://orcid.org/0000-0003-4429-7726&#34;&gt;ORCID record&lt;/a&gt;, with citation counts and my h-index taken from my &lt;a href=&#34;https://scholar.google.com/citations?hl=en&amp;user=jaE_PSoAAAAJ&#34;&gt;Google Scholar profile&lt;/a&gt;, using an &lt;a href=&#34;https://github.com/giuliamasoero/giuliamasoero.github.io/blob/master/content/publications.Rmarkdown&#34;&gt;R script&lt;/a&gt;. If you are interested in an article that is not Open Access, feel free to &lt;a href=&#34;/contact/&#34;&gt;contact me&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Since 2022 I am archiving data and code used for my publications in my &lt;a href=&#34;https://osf.io/ct7g5/&#34;&gt; Open Science Framework page&lt;/a&gt;. The data and code for the analysis in some of the articles in this page can be found in the &lt;a href=&#34;/open_science/&#34;&gt;Open science tab&lt;/a&gt; of my website.&lt;/p&gt;
+&lt;p&gt;My publication list is built automatically from my &lt;a href=&#34;https://orcid.org/0000-0003-4429-7726&#34;&gt;ORCID record&lt;/a&gt;, with citation counts and my h-index taken from my &lt;a href=&#34;https://scholar.google.com/citations?hl=en&amp;user=jaE_PSoAAAAJ&#34;&gt;Google Scholar profile&lt;/a&gt;, using an &lt;a href=&#34;https://github.com/giuliamasoero/giuliamasoero.github.io/blob/master/content/publications.Rmarkdown&#34;&gt;R script&lt;/a&gt;. If you are interested in an article that is not Open Access, feel free to &lt;a href=&#34;https://giuliamasoero.github.io/contact/&#34;&gt;contact me&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Since 2022 I am archiving data and code used for my publications in my &lt;a href=&#34;https://osf.io/ct7g5/&#34;&gt; Open Science Framework page&lt;/a&gt;. The data and code for the analysis in some of the articles in this page can be found in the &lt;a href=&#34;https://giuliamasoero.github.io/open_science/&#34;&gt;Open science tab&lt;/a&gt; of my website.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;Researcher h-index: 11 &lt;i&gt;(as of 10 December 2026)&lt;/i&gt;&lt;/p&gt;
 &lt;p&gt;Total number of citations: 319 &lt;i&gt;(as of 10 December 2026)&lt;/i&gt;&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h3&gt;Published articles&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;22. Jarayseh B, &lt;b&gt;Masoero G&lt;/b&gt;, Bize P (2026) &lt;a href=&#34;https://doi.org/10.1111/1365-2656.70314&#34;&gt;The role of viability selection in shaping short‐ and long‐term consequences of early‐life conditions: An experiment in the Alpine swift&lt;/a&gt;, Journal of Animal Ecology, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;21. &lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A (2026) &lt;a href=&#34;https://doi.org/10.1111/ibi.70020&#34;&gt;Not everyone is shrinking: increases in body mass and wing length in a Sand Martin (Riparia riparia) population in northwestern Italy over two decades&lt;/a&gt;, Ibis, 168 (2), 674-686, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;20. Dumas MN, Krasnay B, Chabot CA, Fraser Franco M, Gagnon É, et al. (2026) &lt;a href=&#34;https://doi.org/10.1093/evlett/qraf051&#34;&gt;Longevity is heritable and negatively genetically correlated between the sexes in yellow-bellied marmots&lt;/a&gt;, Evolution Letters, 10 (2), 165-172, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;19. Meier CM, &lt;b&gt;Masoero G&lt;/b&gt;, Burger M, Sch&amp;auml;rer A, Sahli C, et al. (2026) &lt;a href=&#34;https://doi.org/10.1002/jav.03635&#34;&gt;Low levels of extra-pair paternity in the long-lived colonial Alpine swift Tachymarptis melba&lt;/a&gt;, Journal of Avian Biology, 2026 (4), e03635, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;18. Ivimey-Cook ER, Sánchez-Tójar A, Berberi I, Culina A, Roche DG, et al. (2025) &lt;a href=&#34;https://doi.org/10.1098/rspb.2025.1394&#34;&gt;From policy to practice: progress towards data- and code-sharing in ecology and evolution&lt;/a&gt;, Proceedings of the Royal Society B: Biological Sciences, 292 (2055), [citations: 18].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;17. Battisti C, Ambrosini R, Assandri G, Balestrieri R, Bassi E, et al. (2024) &lt;a href=&#34;http://dx.doi.org/10.30456/avo.2024112&#34;&gt;Conservation front lines need experienced troops: the role of a scientific trust in a changing world&lt;/a&gt;, Avocetta, 48, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;16. Dumas MN, St. Lawrence S, &lt;b&gt;Masoero G&lt;/b&gt;, Bize P, Martin JGA (2024) &lt;a href=&#34;https://doi.org/10.1111/1365-2656.14064&#34;&gt;Adult body mass is heritable, positively genetically correlated and under selection of differing shapes between the sexes in a bird with little apparent sexual dimorphism&lt;/a&gt;, Journal of Animal Ecology, 93 (5), 567-582, [citations: 14].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;15. &lt;b&gt;Masoero G&lt;/b&gt;, Gencheva KG, Ioset N, Bersier LF, Tettamanti F, et al. (2024) &lt;a href=&#34;https://doi.org/10.1098/rsos.231295&#34;&gt;Shrinking Alpine chamois: higher spring temperatures over the last 27 years in Switzerland are linked to a 3 kg reduction in body mass of yearlings&lt;/a&gt;, Royal Society Open Science, 11 (3), 231295, [citations: 8].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;14. &lt;b&gt;Masoero G&lt;/b&gt;, Dumas MN, Martin JGA, Bize P (2024) &lt;a href=&#34;https://doi.org/10.1002/ece3.11491&#34;&gt;Trait-specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts&lt;/a&gt;, Ecology and Evolution, 14 (6), e11491, [citations: 15].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;13. Koivisto E, &lt;b&gt;Masoero G&lt;/b&gt;, Morosinotto C, Le Tortorec E, Korpim&amp;auml;ki E (2024) &lt;a href=&#34;https://doi.org/10.51812/of.130326&#34;&gt;Conspecific density drives sex-specific spatial wintertime distribution and hoarding behaviour of an avian predator&lt;/a&gt;, Ornis Fennica, [citations: 3].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;12. Ilahiane L, Colominas-Ciurò R, Bize P, Boano G, Cucco M, et al. (2023) &lt;a href=&#34;https://doi.org/10.1007/s00436-023-07874-8&#34;&gt;Molecular investigation on infection by haemosporidians in three Western Palearctic species of swift (Apodidae) and their ectoparasitic louse flies&lt;/a&gt;, Parasitology Research, 122 (8), 1787-1794, [citations: 4].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;11. De Pascalis F, De Felice B, Parolini M, Pisu D, Pala D, et al. (2022) &lt;a href=&#34;https://doi.org/10.1016/j.marpolbul.2022.114030&#34;&gt;The hidden cost of following currents: Microplastic ingestion in a planktivorous seabird&lt;/a&gt;, Marine Pollution Bulletin, 182, 114030, [citations: 40].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;10. Class B, &lt;b&gt;Masoero G&lt;/b&gt;, Terraube J, Korpim&amp;auml;ki E (2021) &lt;a href=&#34;https://doi.org/10.1098/rsbl.2021.0286&#34;&gt;Estimating the long-term repeatability of food-hoarding behaviours in an avian predator&lt;/a&gt;, Biology Letters, 17 (7), 20210286, [citations: 5].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;9. Baroni D, &lt;b&gt;Masoero G&lt;/b&gt;, Korpim&amp;auml;ki E, Morosinotto C, Laaksonen T (2021) &lt;a href=&#34;https://doi.org/10.1016/j.foreco.2021.118925&#34;&gt;Habitat choice of a secondary cavity user indicates higher avoidance of disturbed habitat during breeding than during food-hoarding&lt;/a&gt;, Forest Ecology and Management, 483, 118925, [citations: 24].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;8. Korpim&amp;auml;ki E, Hongisto K, &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T (2020) &lt;a href=&#34;http://dx.doi.org/10.1111/jav.02508&#34;&gt;The difference between generalist and specialist: the effects of wide fluctuations in main food abundance on numbers and reproduction of two co‐existing predators&lt;/a&gt;, Journal of Avian Biology, 51 (8), [citations: 45].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;7. &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T, Morosinotto C, Korpim&amp;auml;ki E (2020) &lt;a href=&#34;https://doi.org/10.1007/s00442-020-04607-x&#34;&gt;Age and sex differences in numerical responses, dietary shifts, and total responses of a generalist predator to population dynamics of main prey&lt;/a&gt;, Oecologia, 192 (3), 699-711, [citations: 32].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;6. &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T, Morosinotto C, Korpim&amp;auml;ki E (2020) &lt;a href=&#34;https://doi.org/10.1111/gcb.15250&#34;&gt;Climate change and perishable food hoards of an avian predator: Is the freezer still working?&lt;/a&gt;, Global Change Biology, 26 (10), 5414-5430, [citations: 23].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;5. &lt;b&gt;Masoero G&lt;/b&gt;, Boano G, Tamietti A, Caprio E (2019) &lt;a href=&#34;http://doi.org/10.30456/AVO.2019204&#34;&gt;Proper gravel management may counteract population decline of the Collared Sand Martin Riparia riparia&lt;/a&gt;, Avocetta, 43, 139-147, [citations: 6].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;4. Baroni D, &lt;b&gt;Masoero G&lt;/b&gt; (2018) &lt;a href=&#34;https://doi.org/10.1111/icad.12296&#34;&gt;Complex influence of climate on the distribution and body size of an Alpine species&lt;/a&gt;, Insect Conservation and Diversity, 11 (5), 435-448, [citations: 7].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;3. &lt;b&gt;Masoero G&lt;/b&gt;, Morosinotto C, Laaksonen T, Korpim&amp;auml;ki E (2018) &lt;a href=&#34;https://doi.org/10.1007/s00265-018-2571-x&#34;&gt;Food hoarding of an avian predator: sex- and age-related differences under fluctuating food conditions&lt;/a&gt;, Behavioral Ecology and Sociobiology, 72 (10), 159, [citations: 34].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;2. &lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A, Boano G, Caprio E (2016) &lt;a href=&#34;https://doi.org/10.5253/arde.v104i3.a1&#34;&gt;Apparent constant adult survival of a Sand Martin &lt;i&gt;Riparia riparia&lt;/i&gt; population in relation to climatic variables&lt;/a&gt;, Ardea.&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;1. &lt;b&gt;Masoero G&lt;/b&gt;, Maurino L, Rolando A, Chamberlain D (2016) &lt;a href=&#34;https://doi.org/10.1080/00063657.2016.1214106&#34;&gt;The effect of treeline proximity on predation pressure: an experiment with artificial nests along elevational gradients in the European Alps&lt;/a&gt;, Bird Study, 63 (3), 395-405, [citations: 16].&lt;/p&gt;&lt;h3&gt;Doctoral dissertation&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;&lt;b&gt;Masoero G&lt;/b&gt; (2020) &lt;a href=&#34;http://urn.fi/URN:ISBN:978-951-29-8186-1&#34;&gt;Food hoarding of an avian predator under food limitation and climate change&lt;/a&gt;, Doctoral Dissertation, University of Turku, Turku, Finland, [citations: 2].&lt;/p&gt;&lt;h3&gt;Editorials&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Morganti M, Costanzo A, Assandri G, Battisti C, Bazzi G, et al. (2025) &lt;a href=&#34;https://doi.org/10.30456/avo.28315&#34;&gt;A new life for Avocetta begins in 2025&lt;/a&gt;, Avocetta, 49, 5, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;Catitti B, Campobello D, Bazzi G, &lt;b&gt;Masoero G&lt;/b&gt;, Campioni L (2021) &lt;a href=&#34;https://doi.org/10.30456/avo.2021e1&#34;&gt;Editorial: Mind the (gender) gap: Prospects and strategies for women&#39;s career in ornithology&lt;/a&gt;, Avocetta, 45, 3-7, [citations: 0].&lt;/p&gt;&lt;h3&gt;Conference papers&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Tamietti A, Fasano SG, Pavia M, &lt;b&gt;Masoero G&lt;/b&gt; (2017) &lt;a href=&#34;https://www.researchgate.net/publication/320172313_I_primi_10_anni_di_attivita_della_Stazione_Progetto_Alpi_%27Colle_Vaccera%27&#34;&gt;I primi 10 anni di attività della Stazione Progetto Alpi ‘Colle Vaccera’&lt;/a&gt;, Riassunti del XIX Convegno Italiano di Ornitologia. Torino, 27, [citations: 2].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;&lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A, Caprio E (2013) &lt;a href=&#34;https://ciso-coi.it/wp-content/uploads/2015/12/CIO_2013_low.pdf#page=65&#34;&gt;Trend della popolazione di topino Riparia riparia nel Parco del Po e della Collina Torinese&lt;/a&gt;, XVII Convegno Italiano di Ornitologia, 4-4, [citations: 2].&lt;/p&gt;&lt;h3&gt;Preregistrations&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Ivimey-Cook E, Bliard L, &lt;b&gt;Masoero G&lt;/b&gt;, Szabo B, Verberk W (2024) &lt;a href=&#34;https://doi.org/10.17605/osf.io/zxurh&#34;&gt;The state of code- and data-sharing policies across journals in ecology and evolution&lt;/a&gt;, Internet Archive, [citations: 1].&lt;/p&gt;
+&lt;h3&gt;Published articles&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;22. Jarayseh B, &lt;b&gt;Masoero G&lt;/b&gt;, Bize P (2026) &lt;a href=&#34;https://doi.org/10.1111/1365-2656.70314&#34;&gt;The role of viability selection in shaping short‐ and long‐term consequences of early‐life conditions: An experiment in the Alpine swift&lt;/a&gt;, Journal of Animal Ecology, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;21. &lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A (2026) &lt;a href=&#34;https://doi.org/10.1111/ibi.70020&#34;&gt;Not everyone is shrinking: increases in body mass and wing length in a Sand Martin (Riparia riparia) population in northwestern Italy over two decades&lt;/a&gt;, Ibis, 168 (2), 674-686, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;20. Dumas MN, Krasnay B, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2026) &lt;a href=&#34;https://doi.org/10.1093/evlett/qraf051&#34;&gt;Longevity is heritable and negatively genetically correlated between the sexes in yellow-bellied marmots&lt;/a&gt;, Evolution Letters, 10 (2), 165-172, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;19. Meier CM, &lt;b&gt;Masoero G&lt;/b&gt;, Burger M, Sch&amp;auml;rer A, Sahli C, et al. (2026) &lt;a href=&#34;https://doi.org/10.1002/jav.03635&#34;&gt;Low levels of extra-pair paternity in the long-lived colonial Alpine swift Tachymarptis melba&lt;/a&gt;, Journal of Avian Biology, 2026 (4), e03635, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;18. Ivimey-Cook ER, Sánchez-Tójar A, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2025) &lt;a href=&#34;https://doi.org/10.1098/rspb.2025.1394&#34;&gt;From policy to practice: progress towards data- and code-sharing in ecology and evolution&lt;/a&gt;, Proceedings of the Royal Society B: Biological Sciences, 292 (2055), [citations: 18].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;17. Battisti C, Ambrosini R, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2024) &lt;a href=&#34;http://dx.doi.org/10.30456/avo.2024112&#34;&gt;Conservation front lines need experienced troops: the role of a scientific trust in a changing world&lt;/a&gt;, Avocetta, 48, [citations: 1].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;16. Dumas MN, St. Lawrence S, &lt;b&gt;Masoero G&lt;/b&gt;, Bize P, Martin JGA (2024) &lt;a href=&#34;https://doi.org/10.1111/1365-2656.14064&#34;&gt;Adult body mass is heritable, positively genetically correlated and under selection of differing shapes between the sexes in a bird with little apparent sexual dimorphism&lt;/a&gt;, Journal of Animal Ecology, 93 (5), 567-582, [citations: 14].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;15. &lt;b&gt;Masoero G&lt;/b&gt;, Gencheva KG, Ioset N, Bersier LF, Tettamanti F, et al. (2024) &lt;a href=&#34;https://doi.org/10.1098/rsos.231295&#34;&gt;Shrinking Alpine chamois: higher spring temperatures over the last 27 years in Switzerland are linked to a 3 kg reduction in body mass of yearlings&lt;/a&gt;, Royal Society Open Science, 11 (3), 231295, [citations: 8].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;14. &lt;b&gt;Masoero G&lt;/b&gt;, Dumas MN, Martin JGA, Bize P (2024) &lt;a href=&#34;https://doi.org/10.1002/ece3.11491&#34;&gt;Trait-specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts&lt;/a&gt;, Ecology and Evolution, 14 (6), e11491, [citations: 15].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;13. Koivisto E, &lt;b&gt;Masoero G&lt;/b&gt;, Morosinotto C, Le Tortorec E, Korpim&amp;auml;ki E (2024) &lt;a href=&#34;https://doi.org/10.51812/of.130326&#34;&gt;Conspecific density drives sex-specific spatial wintertime distribution and hoarding behaviour of an avian predator&lt;/a&gt;, Ornis Fennica, [citations: 3].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;12. Ilahiane L, Colominas-Ciurò R, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2023) &lt;a href=&#34;https://doi.org/10.1007/s00436-023-07874-8&#34;&gt;Molecular investigation on infection by haemosporidians in three Western Palearctic species of swift (Apodidae) and their ectoparasitic louse flies&lt;/a&gt;, Parasitology Research, 122 (8), 1787-1794, [citations: 4].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;11. De Pascalis F, De Felice B, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2022) &lt;a href=&#34;https://doi.org/10.1016/j.marpolbul.2022.114030&#34;&gt;The hidden cost of following currents: Microplastic ingestion in a planktivorous seabird&lt;/a&gt;, Marine Pollution Bulletin, 182, 114030, [citations: 40].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;10. Class B, &lt;b&gt;Masoero G&lt;/b&gt;, Terraube J, Korpim&amp;auml;ki E (2021) &lt;a href=&#34;https://doi.org/10.1098/rsbl.2021.0286&#34;&gt;Estimating the long-term repeatability of food-hoarding behaviours in an avian predator&lt;/a&gt;, Biology Letters, 17 (7), 20210286, [citations: 5].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;9. Baroni D, &lt;b&gt;Masoero G&lt;/b&gt;, Korpim&amp;auml;ki E, Morosinotto C, Laaksonen T (2021) &lt;a href=&#34;https://doi.org/10.1016/j.foreco.2021.118925&#34;&gt;Habitat choice of a secondary cavity user indicates higher avoidance of disturbed habitat during breeding than during food-hoarding&lt;/a&gt;, Forest Ecology and Management, 483, 118925, [citations: 24].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;8. Korpim&amp;auml;ki E, Hongisto K, &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T (2020) &lt;a href=&#34;http://dx.doi.org/10.1111/jav.02508&#34;&gt;The difference between generalist and specialist: the effects of wide fluctuations in main food abundance on numbers and reproduction of two co‐existing predators&lt;/a&gt;, Journal of Avian Biology, 51 (8), [citations: 45].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;7. &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T, Morosinotto C, Korpim&amp;auml;ki E (2020) &lt;a href=&#34;https://doi.org/10.1007/s00442-020-04607-x&#34;&gt;Age and sex differences in numerical responses, dietary shifts, and total responses of a generalist predator to population dynamics of main prey&lt;/a&gt;, Oecologia, 192 (3), 699-711, [citations: 32].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;6. &lt;b&gt;Masoero G&lt;/b&gt;, Laaksonen T, Morosinotto C, Korpim&amp;auml;ki E (2020) &lt;a href=&#34;https://doi.org/10.1111/gcb.15250&#34;&gt;Climate change and perishable food hoards of an avian predator: Is the freezer still working?&lt;/a&gt;, Global Change Biology, 26 (10), 5414-5430, [citations: 23].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;5. &lt;b&gt;Masoero G&lt;/b&gt;, Boano G, Tamietti A, Caprio E (2019) &lt;a href=&#34;http://doi.org/10.30456/AVO.2019204&#34;&gt;Proper gravel management may counteract population decline of the Collared Sand Martin Riparia riparia&lt;/a&gt;, Avocetta, 43, 139-147, [citations: 6].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;4. Baroni D, &lt;b&gt;Masoero G&lt;/b&gt; (2018) &lt;a href=&#34;https://doi.org/10.1111/icad.12296&#34;&gt;Complex influence of climate on the distribution and body size of an Alpine species&lt;/a&gt;, Insect Conservation and Diversity, 11 (5), 435-448, [citations: 7].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;3. &lt;b&gt;Masoero G&lt;/b&gt;, Morosinotto C, Laaksonen T, Korpim&amp;auml;ki E (2018) &lt;a href=&#34;https://doi.org/10.1007/s00265-018-2571-x&#34;&gt;Food hoarding of an avian predator: sex- and age-related differences under fluctuating food conditions&lt;/a&gt;, Behavioral Ecology and Sociobiology, 72 (10), 159, [citations: 34].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;2. &lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A, Boano G, Caprio E (2016) &lt;a href=&#34;https://doi.org/10.5253/arde.v104i3.a1&#34;&gt;Apparent constant adult survival of a Sand Martin &lt;i&gt;Riparia riparia&lt;/i&gt; population in relation to climatic variables&lt;/a&gt;, Ardea.&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;1. &lt;b&gt;Masoero G&lt;/b&gt;, Maurino L, Rolando A, Chamberlain D (2016) &lt;a href=&#34;https://doi.org/10.1080/00063657.2016.1214106&#34;&gt;The effect of treeline proximity on predation pressure: an experiment with artificial nests along elevational gradients in the European Alps&lt;/a&gt;, Bird Study, 63 (3), 395-405, [citations: 16].&lt;/p&gt;&lt;h3&gt;Doctoral dissertation&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;&lt;b&gt;Masoero G&lt;/b&gt; (2020) &lt;a href=&#34;http://urn.fi/URN:ISBN:978-951-29-8186-1&#34;&gt;Food hoarding of an avian predator under food limitation and climate change&lt;/a&gt;, Doctoral Dissertation, University of Turku, Turku, Finland, [citations: 2].&lt;/p&gt;&lt;h3&gt;Editorials&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Morganti M, Costanzo A, [...], &lt;b&gt;Masoero G&lt;/b&gt;, [...], et al. (2025) &lt;a href=&#34;https://doi.org/10.30456/avo.28315&#34;&gt;A new life for Avocetta begins in 2025&lt;/a&gt;, Avocetta, 49, 5, [citations: 0].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;Catitti B, Campobello D, Bazzi G, &lt;b&gt;Masoero G&lt;/b&gt;, Campioni L (2021) &lt;a href=&#34;https://doi.org/10.30456/avo.2021e1&#34;&gt;Editorial: Mind the (gender) gap: Prospects and strategies for women&#39;s career in ornithology&lt;/a&gt;, Avocetta, 45, 3-7, [citations: 0].&lt;/p&gt;&lt;h3&gt;Conference papers&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Tamietti A, Fasano SG, Pavia M, &lt;b&gt;Masoero G&lt;/b&gt; (2017) &lt;a href=&#34;https://www.researchgate.net/publication/320172313_I_primi_10_anni_di_attivita_della_Stazione_Progetto_Alpi_%27Colle_Vaccera%27&#34;&gt;I primi 10 anni di attività della Stazione Progetto Alpi ‘Colle Vaccera’&lt;/a&gt;, Riassunti del XIX Convegno Italiano di Ornitologia. Torino, 27, [citations: 2].&lt;/p&gt;&lt;p class=&#34;pub&#34;&gt;&lt;b&gt;Masoero G&lt;/b&gt;, Tamietti A, Caprio E (2013) &lt;a href=&#34;https://ciso-coi.it/wp-content/uploads/2015/12/CIO_2013_low.pdf#page=65&#34;&gt;Trend della popolazione di topino Riparia riparia nel Parco del Po e della Collina Torinese&lt;/a&gt;, XVII Convegno Italiano di Ornitologia, 4-4, [citations: 2].&lt;/p&gt;&lt;h3&gt;Preregistrations&lt;/h3&gt;&lt;p class=&#34;pub&#34;&gt;Ivimey-Cook E, Bliard L, &lt;b&gt;Masoero G&lt;/b&gt;, Szabo B, Verberk W (2024) &lt;a href=&#34;https://doi.org/10.17605/osf.io/zxurh&#34;&gt;The state of code- and data-sharing policies across journals in ecology and evolution&lt;/a&gt;, Internet Archive, [citations: 1].&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Swift rescue centre survey now in 23 languages</title>
-      <link>/post/rescue-swifts-new-languages/</link>
+      <link>https://giuliamasoero.github.io/post/rescue-swifts-new-languages/</link>
       <pubDate>Sat, 23 May 2026 09:00:00 +0000</pubDate>
-      <guid>/post/rescue-swifts-new-languages/</guid>
-      <description>&lt;p&gt;🌍 Big news! The &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt; on swifts and extreme weather is now available in &lt;strong&gt;23 languages&lt;/strong&gt; — 18 new ones added to the original 5.&lt;/p&gt;
+      <guid>https://giuliamasoero.github.io/post/rescue-swifts-new-languages/</guid>
+      <description>&lt;p&gt;🌍 Big news! The &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt; on swifts and extreme weather is now available in &lt;strong&gt;23 languages&lt;/strong&gt; — 18 new ones added to the original 5.&lt;/p&gt;
 &lt;h3 id=&#34;why-so-many-languages&#34;&gt;Why so many languages&lt;/h3&gt;
 &lt;p&gt;Wildlife rescue centres are scattered across the whole continent and often run by volunteers who may not be comfortable filling out a long form in English. To make participation as easy as possible, we have prepared machine translations of the original English form covering most major European languages — from Bulgarian to Ukrainian, passing through Greek, Polish, Portuguese and Turkish.&lt;/p&gt;
 &lt;h3 id=&#34;how-to-use-them&#34;&gt;How to use them&lt;/h3&gt;
 &lt;p&gt;The native versions (English, Italian, German, Spanish, French) were prepared with native speakers and remain the most accurate. The 18 new versions are &lt;strong&gt;automatic translations&lt;/strong&gt;: the meaning is preserved but some wording may sound a little off. If anything is unclear, just write to &lt;strong&gt;&lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/strong&gt; and we&amp;rsquo;ll help.&lt;/p&gt;
-&lt;p&gt;🔗 Pick your language on the project page: &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;🔗 Pick your language on the project page: &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;please-help-us-share&#34;&gt;Please help us share&lt;/h3&gt;
 &lt;p&gt;If you know wildlife rescue centres in countries we haven&amp;rsquo;t reached yet — or if you can share the link in your local community — it makes a real difference. The more centres take part, the better we can document the impact of heatwaves and extreme weather on European swift populations.&lt;/p&gt;
 &lt;p&gt;✉️ Contact: &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/p&gt;
@@ -1080,9 +985,9 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Launching a Europe-wide survey of wildlife rescue centres</title>
-      <link>/post/rescue-swifts-survey-launch/</link>
+      <link>https://giuliamasoero.github.io/post/rescue-swifts-survey-launch/</link>
       <pubDate>Fri, 15 May 2026 09:00:00 +0000</pubDate>
-      <guid>/post/rescue-swifts-survey-launch/</guid>
+      <guid>https://giuliamasoero.github.io/post/rescue-swifts-survey-launch/</guid>
       <description>&lt;p&gt;📣 We are launching a &lt;strong&gt;Europe-wide survey of wildlife rescue centres&lt;/strong&gt; to assess how heatwaves and extreme weather impact swift nestlings, using large-scale admission data.&lt;/p&gt;
 &lt;p&gt;In recent years, wildlife rescue centres have reported sudden spikes in the number of nestlings and fledglings admitted during heatwaves and other extreme events. These patterns remain poorly quantified at large spatial scales — and that is exactly where rescue centres can become unique allies for ecology and conservation.&lt;/p&gt;
 &lt;p&gt;The project focuses on the &lt;strong&gt;common swift (&lt;em&gt;Apus apus&lt;/em&gt;)&lt;/strong&gt;, the &lt;strong&gt;pallid swift (&lt;em&gt;Apus pallidus&lt;/em&gt;)&lt;/strong&gt; and the &lt;strong&gt;Alpine swift (&lt;em&gt;Tachymarptis melba&lt;/em&gt;)&lt;/strong&gt;. By combining rescue data with high-resolution climatic information, we aim to uncover the mechanisms linking extreme weather to mortality risk in young swifts — and to provide evidence-based recommendations for the conservation of breeding colonies.&lt;/p&gt;
@@ -1093,16 +998,16 @@ The variance of the distribution is $\sigma^{2}$.
 &lt;p&gt;&lt;strong&gt;Machine translations&lt;/strong&gt; of the original English form (some wording may not be perfectly accurate — please contact us at &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt; if anything is unclear):&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScZt3P0LTUAlfFd8MBbUUBTYnkRUnILYttyEubBh-DKDyi1Xw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Bulgarian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSdHDM4KqzwBnOI170uXAioez8T7YsxSxb4dHpfMO-kBLYSO1g/viewform?usp=header&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Croatian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeWw3QwWWWnchjqj1am081PE5QjpLnG0Un9oThKu3i86cRMeQ/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Czech&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeH84RG8gh9wUtWy0UqB3AEPmhCUSIkjMV3Q_33QtFyaBaBXA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Danish&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSd8GwWY20z1EoADaiPcgYBUcXjl2dTRbD85I-yMGyWk6nF4rw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dutch&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfQkNNIWpJlzUGMHDsH3sXikWVOXyu479i-RxdzTP0bCXO7cA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Finnish&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSd5DPqpItz7TDxSktXt4zPEObiS1G-HTumvb46Q2bEXc7YTXg/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Greek&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSc9DzikObSllWBNs_sMvkIHh8bWj8FA4T9mkd7vO606eu_pBw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hungarian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfIsF7N_nfUoNg1ivB8dEdvGwQq_5gtTgMlMM5PODOvgjS_EA/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Norwegian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSe7HZj8WliNno89SO2aoU_EK_BeeqIA2mLB7SCDnTX6fXos5g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Polish&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSe1IGKnT-7mhCBmw39wEpU5IAZof1f7UyeBzS9vyK-ay5gTRw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Portuguese&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScICtmL7Cp6tChA0PNKNG3p27Apm5dF98FYnLTXpZi2SaOfhg/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Romanian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSeraZIltFoYQkIzMv9M3DNdMD_CDrlgEkUN10fa0TLcNC0-2g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Serbian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSdHOqsP84MY12GzYfCQV7wzHdJuaQ9JIVfa4G_0PpvCnx_N8g/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slovak&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSf7o2iIHXd8sXsFfS3wHpIsI-q3ZlC--Q5m1SMA5MTntH-O3Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Slovenian&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfWnDutFhXhF7WYwa4xOxEUDdhZaTU4MmYeT5IsRetw0D083Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Swedish&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLScXt7mhA91UCU4e8nLJ3ccZ2hISMhnTmIIJU1t3LpCDcIuR1Q/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Turkish&lt;/a&gt; | &lt;a href=&#34;https://docs.google.com/forms/d/e/1FAIpQLSfqD4tNTySucJTiVx5XDtGu62_AXdYNWlSfi9sYX7bvK7FcAw/viewform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ukrainian&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Please help us by sharing the survey as widely as possible!&lt;/p&gt;
-&lt;p&gt;🔗 Full project description: &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;🔗 Full project description: &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;✉️ Contact: &lt;a href=&#34;mailto:giulia.masoero@vogelwarte.ch&#34;&gt;giulia.masoero@vogelwarte.ch&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Talks and conferences</title>
-      <link>/other/talks/</link>
+      <link>https://giuliamasoero.github.io/other/talks/</link>
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>/other/talks/</guid>
+      <guid>https://giuliamasoero.github.io/other/talks/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;: 17 conference presentations across 10 conferences in 6 countries (2013–2025), of which 10 oral (including 1 invited), 6 posters and 1 speed talk. Plus 12 invited talks (7 seminars, 1 invited conference speaker, 4 invited outreach presentations) across 5 countries.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -1159,33 +1064,33 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Interview on Rai Radio3 Scienza</title>
-      <link>/post/rai-radio3-interview-2026/</link>
+      <link>https://giuliamasoero.github.io/post/rai-radio3-interview-2026/</link>
       <pubDate>Mon, 05 Jan 2026 10:00:00 +0000</pubDate>
-      <guid>/post/rai-radio3-interview-2026/</guid>
+      <guid>https://giuliamasoero.github.io/post/rai-radio3-interview-2026/</guid>
       <description>&lt;p&gt;On 5 January 2026 I joined &lt;strong&gt;Rai Radio3 Scienza&lt;/strong&gt; — the science show of Italian national public radio — to talk about climate change and Alpine swifts (&lt;em&gt;Tachymarptis melba&lt;/em&gt;): how heatwaves and extreme weather affect nestlings, what long-term datasets are telling us, and why wildlife rescue centres are unexpectedly powerful allies in tracking these effects.&lt;/p&gt;
 &lt;p&gt;🎧 Listen to the full episode: &lt;a href=&#34;https://www.raiplaysound.it/audio/2026/01/Radio3-Scienza-del-05012026-f66008f7-c688-4466-8e6e-c526084eee3f.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rai Radio3 Scienza, 05/01/2026&lt;/a&gt; (in Italian).&lt;/p&gt;
-&lt;p&gt;If your wildlife rescue centre collects data on swifts, please consider joining the &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project — we are building a Europe-wide collaboration.&lt;/p&gt;
+&lt;p&gt;If your wildlife rescue centre collects data on swifts, please consider joining the &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project — we are building a Europe-wide collaboration.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Not everyone is shrinking: Sand Martins are getting bigger</title>
-      <link>/post/sand-martin-ibis-2025/</link>
+      <link>https://giuliamasoero.github.io/post/sand-martin-ibis-2025/</link>
       <pubDate>Wed, 15 Oct 2025 09:00:00 +0000</pubDate>
-      <guid>/post/sand-martin-ibis-2025/</guid>
+      <guid>https://giuliamasoero.github.io/post/sand-martin-ibis-2025/</guid>
       <description>&lt;p&gt;Many bird species are getting smaller as the climate warms — but not all of them.&lt;/p&gt;
 &lt;p&gt;In our new paper in &lt;strong&gt;&lt;em&gt;Ibis&lt;/em&gt;&lt;/strong&gt;, Aldo Tamietti and I show that a Sand Martin (&lt;em&gt;Riparia riparia&lt;/em&gt;) population breeding in northwestern Italy has, over more than two decades of standardised monitoring, &lt;strong&gt;increased&lt;/strong&gt; in both body mass and wing length. This is the opposite of the widely reported &amp;ldquo;shrinking-bird&amp;rdquo; pattern.&lt;/p&gt;
 &lt;p&gt;The result reminds us that the global picture is built from very different local stories, and that long-term, standardised datasets — often maintained by ringers and small ornithological stations — are essential to tell those stories apart from noise.&lt;/p&gt;
 &lt;p&gt;🔗 Read the paper: &lt;a href=&#34;https://doi.org/10.1111/ibi.70020&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Masoero &amp;amp; Tamietti (2025), &lt;em&gt;Ibis&lt;/em&gt;, DOI 10.1111/ibi.70020&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Data and analysis scripts archived on the &lt;a href=&#34;/open_science/&#34;&gt;Open Science Framework&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Data and analysis scripts archived on the &lt;a href=&#34;https://giuliamasoero.github.io/open_science/&#34;&gt;Open Science Framework&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Collaborations</title>
-      <link>/collaborations/</link>
+      <link>https://giuliamasoero.github.io/collaborations/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/collaborations/</guid>
+      <guid>https://giuliamasoero.github.io/collaborations/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;a href=&#34;https://giuliamasoero.github.io/project/marie-curie&#34;&gt;
 &lt;img src=&#34;projectAM_round2.png&#34; width=&#34;100px&#34; alt=&#34;Illustration of the Alpine swift project (artwork by Martina Cadin)&#34; style=&#34;float:left;margin:-10px 20px&#34;&gt;&lt;/a&gt;&lt;/p&gt;
@@ -1204,7 +1109,7 @@ The variance of the distribution is $\sigma^{2}$.
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;See the project &lt;a href=&#34;/project/marie-curie/&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;See the project &lt;a href=&#34;https://giuliamasoero.github.io/project/marie-curie/&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h2 id=&#34;heat-stress-during-growth&#34;&gt;Heat stress during growth&lt;/h2&gt;
@@ -1241,9 +1146,9 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>In the media</title>
-      <link>/other/media/</link>
+      <link>https://giuliamasoero.github.io/other/media/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/other/media/</guid>
+      <guid>https://giuliamasoero.github.io/other/media/</guid>
       <description>&lt;p&gt;Here you can see the impact that my research or some of my articles had in the media.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h2 id=&#34;recent-features&#34;&gt;Recent features&lt;/h2&gt;
@@ -1305,9 +1210,9 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Other activities</title>
-      <link>/other/other_activities/</link>
+      <link>https://giuliamasoero.github.io/other/other_activities/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/other/other_activities/</guid>
+      <guid>https://giuliamasoero.github.io/other/other_activities/</guid>
       <description>&lt;p&gt;Some of the other activities I am (or have been) involved in!&lt;/p&gt;
 &lt;h3 id=&#34;work-as-editor&#34;&gt;Work as Editor&lt;/h3&gt;
 &lt;ul&gt;
@@ -1351,7 +1256,7 @@ The variance of the distribution is $\sigma^{2}$.
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp 400w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_8c64331675968929d21f5c9e873d9c13.webp 760w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
                width=&#34;200px&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1397,7 +1302,7 @@ The variance of the distribution is $\sigma^{2}$.
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp 400w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_3568ada4d2c634b1de2307f4c6b6ffb9.webp 760w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1424,7 +1329,7 @@ The variance of the distribution is $\sigma^{2}$.
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp 400w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_c367f3fdc24ad092e6bc907d9a57d8f1.webp 760w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1451,7 +1356,7 @@ The variance of the distribution is $\sigma^{2}$.
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp 400w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_368df4543d6a11bff919dd20c46e33cf.webp 760w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
                width=&#34;100px&#34;
                height=&#34;192&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1485,7 +1390,7 @@ The variance of the distribution is $\sigma^{2}$.
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp 400w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_4ce3fc88c46ed37c9afcfdf34bb16b93.webp 760w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
                width=&#34;760&#34;
                height=&#34;428&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1498,9 +1403,9 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Research funding, grants and awards</title>
-      <link>/other/funding/</link>
+      <link>https://giuliamasoero.github.io/other/funding/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/other/funding/</guid>
+      <guid>https://giuliamasoero.github.io/other/funding/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h3 id=&#34;research-funding-as-principal-investigator&#34;&gt;Research funding (as Principal Investigator)&lt;/h3&gt;
 &lt;ul&gt;
@@ -1534,9 +1439,9 @@ The variance of the distribution is $\sigma^{2}$.
     
     <item>
       <title>Teaching and supervising experience</title>
-      <link>/teaching/</link>
+      <link>https://giuliamasoero.github.io/teaching/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/teaching/</guid>
+      <guid>https://giuliamasoero.github.io/teaching/</guid>
       <description>&lt;h2 id=&#34;teaching-experience&#34;&gt;Teaching experience&lt;/h2&gt;
 &lt;h3 id=&#34;independent-course-leadership-full-course-responsibility&#34;&gt;Independent course leadership (full course responsibility)&lt;/h3&gt;
 &lt;ul&gt;
@@ -1607,44 +1512,26 @@ The variance of the distribution is $\sigma^{2}$.
     </item>
     
     <item>
-      <title>Privacy Policy</title>
-      <link>/privacy/</link>
-      <pubDate>Thu, 19 May 2022 00:00:00 +0100</pubDate>
-      <guid>/privacy/</guid>
-      <description>&lt;p&gt;&amp;hellip;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Terms</title>
-      <link>/terms/</link>
-      <pubDate>Thu, 19 May 2022 00:00:00 +0100</pubDate>
-      <guid>/terms/</guid>
-      <description>&lt;p&gt;&amp;hellip;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
       <title></title>
-      <link>/admin/config.yml</link>
+      <link>https://giuliamasoero.github.io/admin/config.yml</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/admin/config.yml</guid>
+      <guid>https://giuliamasoero.github.io/admin/config.yml</guid>
       <description></description>
     </item>
     
     <item>
       <title></title>
-      <link>/contact/</link>
+      <link>https://giuliamasoero.github.io/contact/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/contact/</guid>
+      <guid>https://giuliamasoero.github.io/contact/</guid>
       <description></description>
     </item>
     
     <item>
       <title></title>
-      <link>/home/</link>
+      <link>https://giuliamasoero.github.io/home/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/home/</guid>
+      <guid>https://giuliamasoero.github.io/home/</guid>
       <description></description>
     </item>
     

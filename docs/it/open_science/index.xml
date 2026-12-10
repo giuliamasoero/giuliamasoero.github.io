@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Open Science | Giulia Masoero</title>
-    <link>/it/open_science/</link>
-      <atom:link href="/it/open_science/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/it/open_science/</link>
+      <atom:link href="https://giuliamasoero.github.io/it/open_science/index.xml" rel="self" type="application/rss+xml" />
     <description>Open Science</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>it-it</language><copyright>© Giulia Masoero</copyright><lastBuildDate>Sun, 08 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Open Science</title>
-      <link>/it/open_science/</link>
+      <link>https://giuliamasoero.github.io/it/open_science/</link>
     </image>
     
   </channel>

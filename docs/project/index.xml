@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Projects | Giulia Masoero</title>
-    <link>/project/</link>
-      <atom:link href="/project/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/project/</link>
+      <atom:link href="https://giuliamasoero.github.io/project/index.xml" rel="self" type="application/rss+xml" />
     <description>Projects</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© Giulia Masoero</copyright><lastBuildDate>Sat, 02 May 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Projects</title>
-      <link>/project/</link>
+      <link>https://giuliamasoero.github.io/project/</link>
     </image>
     
     <item>
       <title>Saving swifts, understanding climate</title>
-      <link>/project/rescue-swifts/</link>
+      <link>https://giuliamasoero.github.io/project/rescue-swifts/</link>
       <pubDate>Sat, 02 May 2026 00:00:00 +0000</pubDate>
-      <guid>/project/rescue-swifts/</guid>
+      <guid>https://giuliamasoero.github.io/project/rescue-swifts/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h2 id=&#34;saving-swifts-understanding-climate-a-europe-wide-rescue-centre-study&#34;&gt;Saving swifts, understanding climate: a Europe-wide rescue centre study&lt;/h2&gt;
 &lt;p&gt;If your centre collects data on swifts, we would be very interested in collaborating. Please complete our short survey to help us map available data and build this network.&lt;/p&gt;
@@ -88,9 +88,9 @@
     
     <item>
       <title>Heat stress in Alpine swifts — from nestlings to lifetime fitness</title>
-      <link>/project/heat-stress/</link>
+      <link>https://giuliamasoero.github.io/project/heat-stress/</link>
       <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>/project/heat-stress/</guid>
+      <guid>https://giuliamasoero.github.io/project/heat-stress/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;How do extreme weather events shape the lives of Alpine swifts, from incubation to old age — and across generations?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Human activities are driving more frequent and more intense extreme climatic events: heatwaves, cold spells, heavy precipitation and droughts. Endothermic vertebrates (birds and mammals) maintain their body temperature within a narrow optimal range, and extreme temperatures during early life can have lasting consequences on growth, physiology, behaviour and life history. Yet we still know surprisingly little about &lt;strong&gt;what thermal conditions actually stress wild nestlings, what the underlying physiological mechanisms are, and how these early-life experiences echo through adult life and across generations&lt;/strong&gt;.&lt;/p&gt;
@@ -101,7 +101,7 @@
 &lt;ul&gt;
 &lt;li&gt;Heatwaves and cold spells have changed dramatically in frequency and intensity across Europe since the 1950s, with a steep increase in the number of heatwaves observed at our study colonies.&lt;/li&gt;
 &lt;li&gt;Nestling body size and growth rate have significantly accelerated between 1999 and the present, coinciding with rising June–July temperatures, and recent quantitative-genetic analyses suggest that these changes are not only phenotypic but also genetic.&lt;/li&gt;
-&lt;li&gt;Wildlife rescue centres routinely report sudden spikes in the number of swift nestlings admitted during heatwaves and other extreme events — an observation that motivated the &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; Europe-wide survey.&lt;/li&gt;
+&lt;li&gt;Wildlife rescue centres routinely report sudden spikes in the number of swift nestlings admitted during heatwaves and other extreme events — an observation that motivated the &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; Europe-wide survey.&lt;/li&gt;
 &lt;li&gt;Pilot data collected at our colonies in 2025 show that &lt;strong&gt;behavioural signs of heat stress in developing nestlings (panting, wing-spreading) start at nest temperatures as low as 27°C&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;Preliminary unpublished analyses indicate adverse effects of heatwaves during incubation on hatching and fledging success, as well as on body size at 50 days of age. In adults, mitochondrial function decreases with increasing temperature, suggesting energy deficits that may impair thermoregulation, growth and survival.&lt;/li&gt;
 &lt;/ul&gt;
@@ -119,7 +119,7 @@
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;future-perspectives&#34;&gt;Future perspectives&lt;/h3&gt;
 &lt;p&gt;The framework is designed to be &lt;strong&gt;broadly scalable and transferable&lt;/strong&gt;: the Alpine swift is a synanthropic species sharing buildings with humans across Europe, so insights from this system can be compared to and extended to other urban-dwelling vertebrates facing the same intensifying thermal stress. In the longer term, the project aims to integrate experimental, longitudinal and demographic evidence into mechanistic, transferable predictions of how endotherms will cope with — and adapt to — an increasingly volatile climate.&lt;/p&gt;
-&lt;p&gt;This work also connects directly to my &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt;, which leverages data from wildlife rescue centres to detect the population-level signature of heatwaves on swift fledglings at the continental scale.&lt;/p&gt;
+&lt;p&gt;This work also connects directly to my &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Europe-wide rescue-centre survey&lt;/a&gt;, which leverages data from wildlife rescue centres to detect the population-level signature of heatwaves on swift fledglings at the continental scale.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaborators&#34;&gt;Collaborators&lt;/h3&gt;
 &lt;ul&gt;
@@ -138,15 +138,15 @@
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;This page summarises the integrative research line on heat stress in Alpine swifts that I am currently building. It is connected to the &lt;a href=&#34;/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project and to the ongoing analyses of growth and body-size change developed during my &lt;a href=&#34;/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;This page summarises the integrative research line on heat stress in Alpine swifts that I am currently building. It is connected to the &lt;a href=&#34;https://giuliamasoero.github.io/project/rescue-swifts/&#34;&gt;Saving swifts, understanding climate&lt;/a&gt; project and to the ongoing analyses of growth and body-size change developed during my &lt;a href=&#34;https://giuliamasoero.github.io/project/marie-curie/&#34;&gt;Marie Skłodowska-Curie Global Fellowship&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Repeatability and heritability of migratory traits in Alpine swifts</title>
-      <link>/project/migratory-traits/</link>
+      <link>https://giuliamasoero.github.io/project/migratory-traits/</link>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
-      <guid>/project/migratory-traits/</guid>
+      <guid>https://giuliamasoero.github.io/project/migratory-traits/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;How flexibly can Alpine swifts (&lt;em&gt;Tachymarptis melba&lt;/em&gt;) adjust their migration behaviour to a changing environment?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Migration is one of the most spectacular phenotypes in vertebrate biology — and one of the most sensitive to global change. To predict how migratory birds will cope with climate change, we need to know how flexibly individuals can adjust their migration from year to year (&lt;strong&gt;repeatability&lt;/strong&gt;), and how much of the among-individual variation has a genetic basis on which selection can act (&lt;strong&gt;heritability&lt;/strong&gt;). For most wild species, both quantities remain very poorly known.&lt;/p&gt;
@@ -193,9 +193,9 @@
     
     <item>
       <title>Changes in Alpine swifts&#39; body size and shape</title>
-      <link>/project/marie-curie/</link>
+      <link>https://giuliamasoero.github.io/project/marie-curie/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/project/marie-curie/</guid>
+      <guid>https://giuliamasoero.github.io/project/marie-curie/</guid>
       <description>&lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Effects of climate change on adult body size: Towards an integrative approach to understand the underlying mechanisms, the consequences across the lifespan, and improve our predictive ability&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Funding&lt;/strong&gt;: This project has received funding from the European Union’s Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No 101025938, project name CLIMGROWTH. Link to the official page &lt;a href=&#34;https://cordis.europa.eu/project/id/101025938&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;official page&lt;/a&gt;&lt;/p&gt;
@@ -220,7 +220,7 @@
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp 400w,
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_3fc55b7bfc8e924a9589eb5bc8ab1b4a.webp 760w,
                /project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/project/marie-curie/msca_hu0aae4191c1435c25b1df15f077507b62_18774_d9c23a82f4a516546ab771cce684f02f.webp&#34;
                width=&#34;200px&#34;
                height=&#34;507&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -271,7 +271,7 @@
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp 400w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_5431334ce2c09b4c6e0fc5c01cdebcdd.webp 760w,
                /media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/fig_art1_hu9ec888ed6a7563869da820fedd258546_587409_20d4b9208372c6c419dee61ed6228d1a.webp&#34;
                width=&#34;400px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -301,8 +301,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-09%2015.45.29_hub8e9b053b7ff67e082bf8b9bc56eab4a_3648584_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-09 15.45.29.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -310,8 +310,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-14%2010.15.08_hue842a30f271c37550f638339d85dc726_3198799_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-14 10.15.08.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -319,8 +319,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/2021-06-28%2010.56.58_hu22f35dc99415f479b1d3ef766c9ca47e_3572348_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;2021-06-28 10.56.58.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -328,8 +328,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.38_hu3a3d384d1b9a4905e4a12ee694bb34c3_99421_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.38.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -337,8 +337,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-swifts&#34; href=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/swifts/WhatsApp%20Image%202021-07-05%20at%2011.19.42_hu45800724ea06062804b44cf47591d250_116856_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2021-07-05 at 11.19.42.jpeg&#34; width=&#34;86&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 
@@ -361,7 +361,7 @@
 
 
 &lt;video controls  &gt;
-  &lt;source src=&#34;/project/marie-curie/video.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://giuliamasoero.github.io/media/swift-colony.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h3 id=&#34;collaborators&#34;&gt;Collaborators&lt;/h3&gt;
@@ -373,9 +373,9 @@
     
     <item>
       <title>Food hoarding of an avian predator under food limitation and climate change</title>
-      <link>/project/phd/</link>
+      <link>https://giuliamasoero.github.io/project/phd/</link>
       <pubDate>Tue, 15 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/project/phd/</guid>
+      <guid>https://giuliamasoero.github.io/project/phd/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Ph.D. thesis&lt;/strong&gt;: &lt;a href=&#34;https://www.utupub.fi/handle/10024/150424 &#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;LINK &lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Funding&lt;/strong&gt;: University of Turku Graduate School (January 2017 - December 2020)&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -434,8 +434,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/20200603_131327.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/20200603_131327_hu4768b852d28e318f784744826045798b_2812572_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;20200603_131327.jpg&#34; width=&#34;391&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -443,8 +443,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/CheckingTengmalmBox_photoJormaNurmi_hu0aa655ea68b5476375c0d04785373fca_422093_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;CheckingTengmalmBox_photoJormaNurmi.jpeg&#34; width=&#34;142&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -452,8 +452,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_01_huc979c033f44141ba782cc45e03243665_2156592_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -461,8 +461,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_AdF_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_AdF_01_hu2e26701bb8f359437746a44e5a7e44cd_2407838_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_AdF_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -470,8 +470,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/PO_nest_01.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/PO_nest_01_hu9ada5c7a627bee7ae1c794db1d031bc1_2568560_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;PO_nest_01.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -479,8 +479,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_02.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_02_hu56ec8fa7479cc9d5e430be1d87e6cb38_3415134_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_02.jpg&#34; width=&#34;338&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -488,8 +488,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/Store_bird_03.jpg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03.jpg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/Store_bird_03_hu9e943fa939cfd60a995af87fe5a8d5b9_1595294_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;Store_bird_03.jpg&#34; width=&#34;207&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -497,8 +497,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%283%29_hu806220a0af62f5ed4de7bf5c6de7b455_431277_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (3).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -506,8 +506,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05%20%284%29_huba4a59747e4e7517f81d05f16f289ffb_146184_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05 (4).jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
     
@@ -515,8 +515,8 @@
     
     
     
-    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
-      &lt;img src=&#34;/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
+    &lt;a data-fancybox=&#34;gallery-field&#34; href=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05.jpeg&#34; &gt;
+      &lt;img src=&#34;https://giuliamasoero.github.io/media/albums/field/WhatsApp%20Image%202020-08-05%20at%2012.40.05_huc1410f598b652039f3b824c60e2448ce_363246_0x190_resize_q75_h2_lanczos.webp&#34; loading=&#34;lazy&#34; alt=&#34;WhatsApp Image 2020-08-05 at 12.40.05.jpeg&#34; width=&#34;107&#34; height=&#34;190&#34;&gt;
     &lt;/a&gt;
   
 

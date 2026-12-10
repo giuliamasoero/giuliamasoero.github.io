@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Others | Giulia Masoero</title>
-    <link>/it/other/</link>
-      <atom:link href="/it/other/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://giuliamasoero.github.io/it/other/</link>
+      <atom:link href="https://giuliamasoero.github.io/it/other/index.xml" rel="self" type="application/rss+xml" />
     <description>Others</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>it-it</language><copyright>© Giulia Masoero</copyright><lastBuildDate>Thu, 12 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>/media/sharing.jpeg</url>
+      <url>https://giuliamasoero.github.io/media/sharing.jpeg</url>
       <title>Others</title>
-      <link>/it/other/</link>
+      <link>https://giuliamasoero.github.io/it/other/</link>
     </image>
     
     <item>
       <title>Talk e conferenze</title>
-      <link>/it/other/talks/</link>
+      <link>https://giuliamasoero.github.io/it/other/talks/</link>
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>/it/other/talks/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/talks/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Sintesi&lt;/strong&gt;: 17 presentazioni a 10 congressi in 6 paesi (2013–2025), di cui 10 orali (compresa 1 su invito), 6 poster e 1 speed talk. Inoltre 12 talk su invito (7 seminari, 1 relatrice invitata in conferenza, 4 presentazioni divulgative su invito) in 5 paesi.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -74,9 +74,9 @@
     
     <item>
       <title>Altre attività</title>
-      <link>/it/other/other_activities/</link>
+      <link>https://giuliamasoero.github.io/it/other/other_activities/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/other_activities/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/other_activities/</guid>
       <description>&lt;p&gt;Alcune delle altre attività in cui sono (o sono stata) coinvolta!&lt;/p&gt;
 &lt;h3 id=&#34;ruoli-editoriali&#34;&gt;Ruoli editoriali&lt;/h3&gt;
 &lt;ul&gt;
@@ -120,7 +120,7 @@
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp 400w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_8c64331675968929d21f5c9e873d9c13.webp 760w,
                /media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_avocetta_hu7276c90c6d6e1e61a6c85eb11f6bc7e2_12787_d2925a57e8cdcb61d9c9555213a27e69.webp&#34;
                width=&#34;200px&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -166,7 +166,7 @@
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp 400w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_3568ada4d2c634b1de2307f4c6b6ffb9.webp 760w,
                /media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_eou_hu4368db1d99090ef3725e3614c59524dc_52889_e7e1914b51015fe0ea10ca16531c06b9.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -193,7 +193,7 @@
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp 400w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_c367f3fdc24ad092e6bc907d9a57d8f1.webp 760w,
                /media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_ciso_hu29c8ca8ff86771bf44fda653dba65074_100601_4cbdb86f0ffee4791f47890c1358884e.webp&#34;
                width=&#34;100px&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -220,7 +220,7 @@
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp 400w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_368df4543d6a11bff919dd20c46e33cf.webp 760w,
                /media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_gpso_hu1a9b02001353a53861e4c15b23fcfc1a_28140_4a946e9685731ceba644772b1f56058f.webp&#34;
                width=&#34;100px&#34;
                height=&#34;192&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -254,7 +254,7 @@
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp 400w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_4ce3fc88c46ed37c9afcfdf34bb16b93.webp 760w,
                /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
-               src=&#34;/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
                width=&#34;760&#34;
                height=&#34;428&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -267,9 +267,9 @@
     
     <item>
       <title>Finanziamenti, grant e premi</title>
-      <link>/it/other/funding/</link>
+      <link>https://giuliamasoero.github.io/it/other/funding/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/funding/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/funding/</guid>
       <description>&lt;p&gt; &lt;/p&gt;
 &lt;h3 id=&#34;finanziamenti-di-ricerca-come-principal-investigator&#34;&gt;Finanziamenti di ricerca (come Principal Investigator)&lt;/h3&gt;
 &lt;ul&gt;
@@ -301,7 +301,7 @@
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp 400w,
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_384a142cbaa4a8fcbb89d3d5ca4a58a0.webp 760w,
                /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
-               src=&#34;/media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp&#34;
+               src=&#34;https://giuliamasoero.github.io/media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp&#34;
                width=&#34;180px&#34;
                height=&#34;358&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -330,9 +330,9 @@
     
     <item>
       <title>Sui media</title>
-      <link>/it/other/media/</link>
+      <link>https://giuliamasoero.github.io/it/other/media/</link>
       <pubDate>Thu, 19 May 2022 00:00:00 +0000</pubDate>
-      <guid>/it/other/media/</guid>
+      <guid>https://giuliamasoero.github.io/it/other/media/</guid>
       <description>&lt;p&gt;Qui puoi vedere l&amp;rsquo;impatto che la mia ricerca o alcuni dei miei articoli hanno avuto sui media.&lt;/p&gt;
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
 &lt;h2 id=&#34;apparizioni-recenti&#34;&gt;Apparizioni recenti&lt;/h2&gt;
