@@ -67,5 +67,5 @@ A full record can be found on [my Web of Science page](https://www.webofscience.
 * **2021 - Women in Ornithology series**. During my time in CISO I helped organising a series of six conferences in which the protagonists were the researches and the initiatives conducted by women. The initiative aimed at celebrating The International Day of Women and Girls in Science promoted by the United Nations. The description of the initiative and the video recordings of the conferences can be found [here](https://ciso-coi.it/en/attivita/le-donne-nellornitologia/) (description in English, videos in Italian).
 
 <a href="https://ciso-coi.it/en/attivita/le-donne-nellornitologia/" target="_blank" rel="noopener noreferrer">
-{{< figure src="Women.jpeg" caption="Thanks to Roberto Alfonso Apicella for the photo." alt="Group photo from the Women in Natural Sciences event, organised by ANP and GPSO" numbered="false">}}
+{{< figure library="true" src="women.jpeg" caption="Thanks to Roberto Alfonso Apicella for the photo." alt="Group photo from the Women in Natural Sciences event, organised by ANP and GPSO" numbered="false">}}
 </a>

@@ -56,7 +56,7 @@ social:
   link: https://github.com/giuliamasoero
 - icon: cv
   icon_pack: ai
-  link: uploads/cv.pdf
+  link: https://giuliamasoero.github.io/uploads/cv.pdf
 ---
 <!-- Biographie -->
 
@@ -76,4 +76,4 @@ Au-delà de la recherche, je contribue à des sociétés ornithologiques, à des
 
 Quand je ne suis pas en train d'écrire des modèles mixtes en R ou d'analyser des courbes de croissance d'oisillons, on me trouve probablement en randonnée dans une belle forêt ou en montagne, à observer les oiseaux et d'autres animaux, ou à lire un livre au soleil. Quelques actualités et discussions sur [Bluesky](https://bsky.app/profile/giumasoero.bsky.social) et [GitHub](https://github.com/giuliamasoero).
 
-<p>📄 <a href="uploads/cv.pdf" target="_blank" rel="noopener noreferrer"><strong>Télécharger mon CV complet (PDF)</strong></a></p>
+<p>📄 <a href="/uploads/cv.pdf" target="_blank" rel="noopener noreferrer"><strong>Télécharger mon CV complet (PDF)</strong></a></p>

@@ -67,5 +67,5 @@ L'elenco completo è disponibile sulla [mia pagina Web of Science](https://www.w
 * __2021 — Le Donne nell'Ornitologia__. Durante il mio mandato in CISO ho contribuito a organizzare una serie di sei conferenze in cui le protagoniste erano le ricerche e le iniziative condotte da donne. L'iniziativa celebrava la Giornata Internazionale delle Donne e delle Ragazze nella Scienza, promossa dall'ONU. La descrizione dell'iniziativa e le registrazioni video delle conferenze si trovano [qui](https://ciso-coi.it/en/attivita/le-donne-nellornitologia/).
 
 <a href="https://ciso-coi.it/en/attivita/le-donne-nellornitologia/" target="_blank" rel="noopener noreferrer">
-{{< figure src="Women.jpeg" caption="Grazie a Roberto Alfonso Apicella per la foto." alt="Foto di gruppo dell'evento 'Donne nelle Scienze Naturali', organizzato da ANP e GPSO" numbered="false">}}
+{{< figure library="true" src="women.jpeg" caption="Grazie a Roberto Alfonso Apicella per la foto." alt="Foto di gruppo dell'evento 'Donne nelle Scienze Naturali', organizzato da ANP e GPSO" numbered="false">}}
 </a>

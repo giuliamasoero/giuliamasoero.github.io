@@ -11,7 +11,7 @@ cta:
   url: '#about'
 cta_alt:
   label: 'Télécharger le CV'
-  url: 'uploads/cv.pdf'
+  url: 'https://giuliamasoero.github.io/uploads/cv.pdf'
 
 design:
   background:

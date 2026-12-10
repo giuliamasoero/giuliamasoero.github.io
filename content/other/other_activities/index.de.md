@@ -67,5 +67,5 @@ Die vollständige Liste ist auf [meiner Web of Science-Seite](https://www.webofs
 * __2021 — Frauen in der Ornithologie__. Während meiner Zeit beim CISO habe ich mitgeholfen, eine Reihe von sechs Konferenzen zu organisieren, in denen die Forschung und die Initiativen von Frauen im Mittelpunkt standen. Die Initiative würdigte den von den Vereinten Nationen ausgerufenen Internationalen Tag der Frauen und Mädchen in der Wissenschaft. Beschreibung und Videoaufzeichnungen der Konferenzen finden sich [hier](https://ciso-coi.it/en/attivita/le-donne-nellornitologia/).
 
 <a href="https://ciso-coi.it/en/attivita/le-donne-nellornitologia/" target="_blank" rel="noopener noreferrer">
-{{< figure src="Women.jpeg" caption="Danke an Roberto Alfonso Apicella für das Foto." alt="Gruppenfoto vom Veranstaltung 'Frauen in den Naturwissenschaften', organisiert von ANP und GPSO" numbered="false">}}
+{{< figure library="true" src="women.jpeg" caption="Danke an Roberto Alfonso Apicella für das Foto." alt="Gruppenfoto vom Veranstaltung 'Frauen in den Naturwissenschaften', organisiert von ANP und GPSO" numbered="false">}}
 </a>
