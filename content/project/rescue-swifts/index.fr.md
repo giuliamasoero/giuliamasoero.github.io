@@ -40,7 +40,7 @@ __Le questionnaire est actuellement disponible en 23 langues.__
 
 **Traductions préparées avec des locuteurs natifs** (à privilégier si vous parlez la langue) :
 
-__[Français](https://docs.google.com/forms/d/1PqohIEwKHGMrZxPja_yjv6eYKq2AuDa_hMwMTAPBq0o/edit) | [English](https://docs.google.com/forms/d/e/1FAIpQLSdwDShCrA625ioAAxCUD5JYPfL2kzZtmJvEew_NztnkcL2d1A/viewform?usp=header) | [Deutsch](https://docs.google.com/forms/d/e/1FAIpQLSf2ebL0YxYsYcINz98Xm8WpC3wx0nPY21Z7-ARZ334KV29oAA/viewform?usp=header) | [Español](https://docs.google.com/forms/d/e/1FAIpQLSfFXmQSlbMKuALrnFmMY5D58jMn0eRG1enuOiMu80YzeuUgIA/viewform) | [Italiano](https://docs.google.com/forms/d/e/1FAIpQLSepZu8TuxsQU3zbs-5npMmG1RVwJTLq1oWliu1IEm8WAC0qDQ/viewform?usp=header)__
+__[Français](https://docs.google.com/forms/d/e/1FAIpQLScxVRFMfi02OLsGQQqi1qyuQ4ZHq1lEtspFH4nNdr_uhRyrJw/viewform) | [English](https://docs.google.com/forms/d/e/1FAIpQLSdwDShCrA625ioAAxCUD5JYPfL2kzZtmJvEew_NztnkcL2d1A/viewform?usp=header) | [Deutsch](https://docs.google.com/forms/d/e/1FAIpQLSf2ebL0YxYsYcINz98Xm8WpC3wx0nPY21Z7-ARZ334KV29oAA/viewform?usp=header) | [Español](https://docs.google.com/forms/d/e/1FAIpQLSfFXmQSlbMKuALrnFmMY5D58jMn0eRG1enuOiMu80YzeuUgIA/viewform) | [Italiano](https://docs.google.com/forms/d/e/1FAIpQLSepZu8TuxsQU3zbs-5npMmG1RVwJTLq1oWliu1IEm8WAC0qDQ/viewform?usp=header)__
 
 **Traductions automatiques** de la version originale anglaise (certaines formulations peuvent ne pas être parfaitement exactes — si quelque chose n'est pas clair, écrivez-nous à giulia.masoero@vogelwarte.ch) :
 
