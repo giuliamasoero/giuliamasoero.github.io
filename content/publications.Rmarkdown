@@ -247,6 +247,9 @@ summarise_one <- function(ws) {
   }
   type <- ws[["type"]] %||% NA_character_
   title <- ws[["title"]][["title"]][["value"]] %||% NA_character_
+  # some publishers send titles with HTML tags and line breaks in them, which
+  # would stop them matching Google Scholar
+  title <- str_squish(str_remove_all(title, "</?[A-Za-z][^>]*>"))
   year <- as.integer(ws[["publication-date"]][["year"]][["value"]] %||% NA)
   # ORCID's optional URL field - the only link available for records with no
   # DOI (e.g. conference proceedings). Fill it in on ORCID and it appears here.
