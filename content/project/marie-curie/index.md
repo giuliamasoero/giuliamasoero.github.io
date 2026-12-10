@@ -73,7 +73,7 @@ Overall, our results suggest that measures of feather growth and, to some extent
 
 __A video of one of our colonies in Solothurn__
 
-{{< video src="video.mp4" controls="yes" >}}
+{{< video src="swift-colony.mp4" controls="yes" >}}
 
 <p>&nbsp;</p>
 

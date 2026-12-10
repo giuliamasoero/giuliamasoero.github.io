@@ -28,3 +28,5 @@ advanced:
 **Animal ecology · Climate change · Long-term datasets · Swifts**
 
 Postdoctoral researcher at the Swiss Ornithological Institute, studying how a warming world is reshaping the lives of birds — from nestling growth in Alpine swifts to body size change across decades.
+
+{{< survey_banner >}}🐦 **Wildlife rescue centres:** please fill in our swift survey by **31 January 2027** →{{< /survey_banner >}}

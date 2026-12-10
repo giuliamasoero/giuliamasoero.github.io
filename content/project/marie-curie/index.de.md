@@ -72,7 +72,7 @@ Insgesamt deuten unsere Ergebnisse darauf hin, dass Messungen des Federwachstums
 
 __Ein Video einer unserer Kolonien in Solothurn__
 
-{{< video src="video.mp4" controls="yes" >}}
+{{< video src="swift-colony.mp4" controls="yes" >}}
 
 <p>&nbsp;</p>
 

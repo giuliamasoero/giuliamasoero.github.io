@@ -72,7 +72,7 @@ Globalement, nos résultats suggèrent que les mesures de la croissance des plum
 
 __Une vidéo de l'une de nos colonies à Soleure__
 
-{{< video src="video.mp4" controls="yes" >}}
+{{< video src="swift-colony.mp4" controls="yes" >}}
 
 <p>&nbsp;</p>
 

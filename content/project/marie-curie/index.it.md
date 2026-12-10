@@ -72,7 +72,7 @@ Nel complesso, i nostri risultati suggeriscono che le misure della crescita dell
 
 __Un video di una delle nostre colonie a Soletta__
 
-{{< video src="video.mp4" controls="yes" >}}
+{{< video src="swift-colony.mp4" controls="yes" >}}
 
 <p>&nbsp;</p>
 

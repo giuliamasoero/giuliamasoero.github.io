@@ -51,6 +51,8 @@ Unterzeichnerin des Commitment to Research Transparency:
 
 Öffentlich archivierte Datensätze (und Analyseskripte):
 
+* Meier, CM; **Masoero, G**; Bize, P; Karaardıç, H; Özsemir, AC; Peev, S; Aymi, R; Liechti, F (2026). _**GeoLocator Data Package**_: Alpine swifts (Embargo bis 2031). Zenodo. [DOI: 10.5281/zenodo.24355096](https://doi.org/10.5281/zenodo.24355096)
+* Rodrigues, AV; Baldoni, C; Ghilardi, M; Kelleher, S; Kumar, A; Luquet, M; Récapet, C; Bairos-Novak, KR; **Masoero, G**; Paquet, M; Sánchez-Tójar, A; Shafiei Sabet, S; van Dis, N (2026). _**SORTEE CodeStandard**_: A Code Standard for Ecology and Evolution (v1.0.0). Zenodo. [DOI: 10.5281/zenodo.24928689](https://doi.org/10.5281/zenodo.24928689)
 * Jarrett, C; Marcacci, G; Burri, M; **Masoero, G**; Bize, P; Helm, B; Oppel, S; Kéry, M (2026). _**Data and scripts for**_: An improved method for quantifying diet composition and diversity from metabarcoding data. Zenodo. [DOI: 10.5281/zenodo.22662228](https://doi.org/10.5281/zenodo.22662228)
 * Meier, CM; **Masoero, G**; Burger, M; Schärer, A; Sahli, C; Bize, P; Jacob, G (2026). _**Data for**_: Low levels of extra-pair paternity in the long-lived colonial Alpine swift _Tachymarptis melba_. Zenodo. [DOI: 10.5281/zenodo.21134097](https://doi.org/10.5281/zenodo.21134097)
 * Jarayseh, B; **Masoero, G**; Bize, P (2026). _**Data and script for**_: The role of viability selection in shaping short- and long-term consequences of early-life conditions: An experiment in the Alpine swift. Open Science Framework. [DOI: 10.17605/OSF.IO/4RFCX](https://osf.io/4rfcx/)

@@ -1,0 +1,5 @@
+{{/* Homepage call for the swift survey. Disappears at the first site rebuild
+     (at least weekly) after the date below. Update it if the deadline moves. */}}
+{{ if lt now.Unix (time "2027-02-01T00:00:00+01:00").Unix }}
+<a href="{{ "project/rescue-swifts/" | relLangURL }}" style="display:inline-block; margin-top:1rem; padding:.7rem 1.1rem; border-radius:.6rem; background:rgba(255,255,255,.94); color:#14324a; font-size:1rem; line-height:1.4; text-decoration:none;">{{ .Inner | markdownify }}</a>
+{{ end }}

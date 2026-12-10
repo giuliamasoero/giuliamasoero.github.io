@@ -28,3 +28,5 @@ advanced:
 **Écologie animale · Changement climatique · Jeux de données à long terme · Martinets**
 
 Chercheuse postdoctorante à la Station ornithologique suisse, j'étudie comment un monde qui se réchauffe transforme la vie des oiseaux — de la croissance des oisillons de martinet à ventre blanc aux changements de taille corporelle à travers les décennies.
+
+{{< survey_banner >}}🐦 **Centres de soins de la faune sauvage :** merci de remplir notre questionnaire sur les martinets avant le **31 janvier 2027** →{{< /survey_banner >}}

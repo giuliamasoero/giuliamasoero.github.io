@@ -653,6 +653,14 @@ collapse_authors <- function(authors, you = "Masoero G", max_authors = 5) {
   n <- length(authors)
   you_idx <- which(authors == sprintf("<b>%s</b>", you) | authors == you)
   if (n <= max_authors) return(paste(authors, collapse = ", "))
+  # Scholar cuts long author lists short and ends them with "...". If your name
+  # is in the missing part, show it in the same style as below.
+  if (length(you_idx) == 0 && any(authors %in% c("...", "\u2026"))) {
+    return(paste(
+      c(authors[1:2], "[...]", sprintf("<b>%s</b>", you), "[...]", "et al."),
+      collapse = ", "
+    ))
+  }
   if (length(you_idx) == 0 || you_idx[1] <= max_authors) {
     return(paste(c(authors[1:max_authors], "et al."), collapse = ", "))
   }

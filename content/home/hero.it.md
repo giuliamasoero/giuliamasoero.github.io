@@ -28,3 +28,5 @@ advanced:
 **Ecologia animale · Cambiamento climatico · Dataset a lungo termine · Rondoni**
 
 Ricercatrice postdoc all'Istituto Ornitologico Svizzero, studio come un mondo che si riscalda stia rimodellando la vita degli uccelli — dalla crescita dei pulli di rondone maggiore ai cambiamenti delle dimensioni corporee nell'arco di decenni.
+
+{{< survey_banner >}}🐦 **Centri di recupero della fauna selvatica:** compilate il nostro questionario sui rondoni entro il **31 gennaio 2027** →{{< /survey_banner >}}

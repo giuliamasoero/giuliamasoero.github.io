@@ -28,3 +28,5 @@ advanced:
 **Tierökologie · Klimawandel · Langzeitdaten · Segler**
 
 Postdoktorandin an der Schweizerischen Vogelwarte. Ich untersuche, wie eine wärmer werdende Welt das Leben der Vögel verändert — vom Wachstum der Alpenseglerküken bis hin zu Veränderungen der Körpergröße über Jahrzehnte hinweg.
+
+{{< survey_banner >}}🐦 **Wildtierauffangstationen:** Bitte füllen Sie unseren Segler-Fragebogen bis zum **31. Januar 2027** aus →{{< /survey_banner >}}
