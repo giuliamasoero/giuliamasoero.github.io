@@ -30,9 +30,9 @@ Accogliamo con entusiasmo la collaborazione dei centri di recupero della fauna s
 
 L'estate 2026 è stata straordinaria in tutta Europa: ondate di calore lunghe, intense e ripetute hanno battuto record di temperatura in molti paesi. Sappiamo che molti centri di recupero della fauna selvatica sono stati in prima linea, ricevendo un numero senza precedenti di pulli e giovani di rondone caduti da nidi surriscaldati. Se il tuo centro ha vissuto tutto questo — prima di tutto, grazie. **I tuoi dati del 2026 sono particolarmente preziosi e possono aiutarci a quantificare, su scala continentale, l'impatto di questa stagione eccezionale sui rondoni europei.**
 
-### 📅 Compila il questionario entro il 31 ottobre 2026
+### 📅 Compila il questionario entro il 31 gennaio 2027
 
-Per includere la straordinaria stagione 2026 nelle nostre prime analisi, ti chiediamo di compilare il questionario entro il **31 ottobre 2026**. Questo ci darà il tempo di mappare i centri partecipanti prima di avviare la fase mirata di condivisione dei dati e analisi. Se non riesci a rispettare questa scadenza ma vuoi comunque partecipare, scrivici a giulia.masoero@vogelwarte.ch — troveremo il modo di includerti.
+Per includere la straordinaria stagione 2026 nelle nostre prime analisi, ti chiediamo di compilare il questionario entro il **31 gennaio 2027**. Questo ci darà il tempo di mappare i centri partecipanti prima di avviare la fase mirata di condivisione dei dati e analisi. Se non riesci a rispettare questa scadenza ma vuoi comunque partecipare, scrivici a giulia.masoero@vogelwarte.ch — troveremo il modo di includerti.
 
 <p>&nbsp;</p>
 
