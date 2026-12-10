@@ -1,7 +1,7 @@
 {
   "h_index": 11,
-  "total_cites": 318,
-  "fetched": "06 December 2026",
+  "total_cites": 319,
+  "fetched": "10 December 2026",
   "works": [
     {
       "key": "thedifferencebetweengeneralistandspecialisttheeffectsofwidefluctuationsinmainfoodabundanceonnumbersandreproductionoftwocoexistingpredators",
@@ -184,6 +184,15 @@
       "year": 2013
     },
     {
+      "key": "longevityisheritableandnegativelygeneticallycorrelatedbetweenthesexesinyellowbelliedmarmots",
+      "title": "Longevity is heritable and negatively genetically correlated between the sexes in yellow-bellied marmots",
+      "author": "MN Dumas, B Krasnay, CA Chabot, M Fraser Franco, É Gagnon, ...",
+      "journal": "Evolution Letters",
+      "number": "10 (2), 165-172",
+      "cites": 1,
+      "year": 2026
+    },
+    {
       "key": "noteveryoneisshrinkingincreasesinbodymassandwinglengthinasandmartinripariaripariapopulationinnorthwesternitalyovertwodecades",
       "title": "Not everyone is shrinking: increases in body mass and wing length in a Sand Martin (Riparia riparia) population in northwestern Italy over two decades",
       "author": "G Masoero, A Tamietti",
@@ -216,15 +225,6 @@
       "author": "CM Meier, G Masoero, M Burger, A Schärer, C Sahli, P Bize, G Jacob",
       "journal": "Journal of Avian Biology",
       "number": "2026 (4), e03635",
-      "cites": 0,
-      "year": 2026
-    },
-    {
-      "key": "longevityisheritableandnegativelygeneticallycorrelatedbetweenthesexesinyellowbelliedmarmots",
-      "title": "Longevity is heritable and negatively genetically correlated between the sexes in yellow-bellied marmots",
-      "author": "MN Dumas, B Krasnay, CA Chabot, M Fraser Franco, É Gagnon, ...",
-      "journal": "Evolution Letters",
-      "number": "10 (2), 165-172",
       "cites": 0,
       "year": 2026
     },
