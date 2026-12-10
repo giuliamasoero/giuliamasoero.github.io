@@ -63,7 +63,7 @@ Die vollständige Liste ist auf [meiner Web of Science-Seite](https://www.webofs
 
 ### Frauen in der Wissenschaft
 
-* __2023 — Frauen in den Naturwissenschaften__. Geladener Vortrag im Rahmen der Seminarreihe der ANP (Associazione Naturalisti Piemontesi) und der GPSO (Gruppo Piemontese di Studi Ornitologici). [Programm](https://naturalistipiemontesi.wordpress.com/2023/03/26/le-donne-nelle-scienze-naturali/) — [Video](https://www.youtube.com/watch?v=XsYsxGwqd88).
+* __2023 — Frauen in den Naturwissenschaften__. Geladener Vortrag im Rahmen der Seminarreihe der ANP (Associazione Naturalisti Piemontesi) und der GPSO (Gruppo Piemontese di Studi Ornitologici). [Video](https://www.youtube.com/watch?v=XsYsxGwqd88).
 * __2021 — Frauen in der Ornithologie__. Während meiner Zeit beim CISO habe ich mitgeholfen, eine Reihe von sechs Konferenzen zu organisieren, in denen die Forschung und die Initiativen von Frauen im Mittelpunkt standen. Die Initiative würdigte den von den Vereinten Nationen ausgerufenen Internationalen Tag der Frauen und Mädchen in der Wissenschaft. Beschreibung und Videoaufzeichnungen der Konferenzen finden sich [hier](https://ciso-coi.it/en/attivita/le-donne-nellornitologia/).
 
 <a href="https://ciso-coi.it/en/attivita/le-donne-nellornitologia/" target="_blank" rel="noopener noreferrer">

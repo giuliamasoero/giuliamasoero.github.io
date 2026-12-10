@@ -63,7 +63,7 @@ La liste complète est consultable sur [ma page Web of Science](https://www.webo
 
 ### Femmes dans la science
 
-* __2023 — Les femmes dans les sciences naturelles__. Intervention sur invitation dans le cadre de la série de séminaires organisée par ANP (Associazione Naturalisti Piemontesi) et GPSO (Gruppo Piemontese di Studi Ornitologici). [Programme](https://naturalistipiemontesi.wordpress.com/2023/03/26/le-donne-nelle-scienze-naturali/) — [Vidéo](https://www.youtube.com/watch?v=XsYsxGwqd88).
+* __2023 — Les femmes dans les sciences naturelles__. Intervention sur invitation dans le cadre de la série de séminaires organisée par ANP (Associazione Naturalisti Piemontesi) et GPSO (Gruppo Piemontese di Studi Ornitologici). [Vidéo](https://www.youtube.com/watch?v=XsYsxGwqd88).
 * __2021 — Les femmes dans l'ornithologie__. Pendant mon mandat au CISO, j'ai contribué à organiser une série de six conférences mettant à l'honneur des recherches et des initiatives menées par des femmes. L'initiative célébrait la Journée internationale des femmes et des filles de science, promue par l'ONU. La description et les enregistrements vidéo des conférences sont disponibles [ici](https://ciso-coi.it/en/attivita/le-donne-nellornitologia/).
 
 <a href="https://ciso-coi.it/en/attivita/le-donne-nellornitologia/" target="_blank" rel="noopener noreferrer">

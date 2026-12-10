@@ -58,7 +58,7 @@ __2024__
 
 __2024__
 
-- __Bashar Jarayseh__. Stage de master — Université de Munich, Allemagne. "__Effets à long terme des conditions de développement précoce chez le martinet à ventre blanc (_Tachymarptis melba_)__". *Résultats :* article en révision (*Journal of Animal Ecology*), [preprint disponible](https://doi.org/10.31219/osf.io/ukj69_v1). Co-directeur : Pierre Bize (Station ornithologique suisse).
+- __Bashar Jarayseh__. Stage de master — Université de Munich, Allemagne. "__Effets à long terme des conditions de développement précoce chez le martinet à ventre blanc (_Tachymarptis melba_)__". *Résultats :* [article publié](https://doi.org/10.1111/1365-2656.70314) dans *Journal of Animal Ecology* (2026). Co-directeur : Pierre Bize (Station ornithologique suisse).
 
 __2023__
 

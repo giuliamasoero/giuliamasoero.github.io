@@ -58,7 +58,7 @@ __2024__
 
 __2024__
 
-- __Bashar Jarayseh__. Tirocinio MSc — Università di Monaco, Germania. "__Effetti a lungo termine delle condizioni di sviluppo nelle prime fasi di vita nel rondone maggiore (_Tachymarptis melba_)__". *Risultati:* articolo in revisione (*Journal of Animal Ecology*), [preprint disponibile](https://doi.org/10.31219/osf.io/ukj69_v1). Co-supervisore: Pierre Bize (Istituto Ornitologico Svizzero).
+- __Bashar Jarayseh__. Tirocinio MSc — Università di Monaco, Germania. "__Effetti a lungo termine delle condizioni di sviluppo nelle prime fasi di vita nel rondone maggiore (_Tachymarptis melba_)__". *Risultati:* [articolo pubblicato](https://doi.org/10.1111/1365-2656.70314) su *Journal of Animal Ecology* (2026). Co-supervisore: Pierre Bize (Istituto Ornitologico Svizzero).
 
 __2023__
 

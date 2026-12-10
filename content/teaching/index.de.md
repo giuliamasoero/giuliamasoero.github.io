@@ -58,7 +58,7 @@ __2024__
 
 __2024__
 
-- __Bashar Jarayseh__. Masterpraktikum — Universität München, Deutschland. "__Langfristige Auswirkungen früher Entwicklungsbedingungen beim Alpensegler (_Tachymarptis melba_)__". *Ergebnisse:* Artikel in Begutachtung (*Journal of Animal Ecology*), [Preprint verfügbar](https://doi.org/10.31219/osf.io/ukj69_v1). Co-Betreuer: Pierre Bize (Schweizerische Vogelwarte).
+- __Bashar Jarayseh__. Masterpraktikum — Universität München, Deutschland. "__Langfristige Auswirkungen früher Entwicklungsbedingungen beim Alpensegler (_Tachymarptis melba_)__". *Ergebnisse:* [Artikel veröffentlicht](https://doi.org/10.1111/1365-2656.70314) in *Journal of Animal Ecology* (2026). Co-Betreuer: Pierre Bize (Schweizerische Vogelwarte).
 
 __2023__
 

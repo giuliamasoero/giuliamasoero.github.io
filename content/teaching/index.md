@@ -58,7 +58,7 @@ __2024__
 
 __2024__
 
-- __Bashar Jarayseh__. MSc internship — University of Munich, Germany. "__Long-term effects of early-life developmental conditions in Alpine swift (_Tachymarptis melba_)__". *Outcomes:* article under review (*Journal of Animal Ecology*), [preprint available](https://doi.org/10.31219/osf.io/ukj69_v1). Co-supervisor: Pierre Bize (Swiss Ornithological Institute).
+- __Bashar Jarayseh__. MSc internship — University of Munich, Germany. "__Long-term effects of early-life developmental conditions in Alpine swift (_Tachymarptis melba_)__". *Outcomes:* [article published](https://doi.org/10.1111/1365-2656.70314) in *Journal of Animal Ecology* (2026). Co-supervisor: Pierre Bize (Swiss Ornithological Institute).
 
 __2023__
 
