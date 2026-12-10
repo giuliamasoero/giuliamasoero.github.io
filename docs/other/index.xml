@@ -728,7 +728,14 @@
 
 &lt;figure  id=&#34;figure-thanks-to-roberto-alfonso-apicella-for-the-photo&#34;&gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;Women.jpeg&#34; alt=&#34;Group photo from the Women in Natural Sciences event, organised by ANP and GPSO&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Group photo from the Women in Natural Sciences event, organised by ANP and GPSO&#34; srcset=&#34;
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp 400w,
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_4ce3fc88c46ed37c9afcfdf34bb16b93.webp 760w,
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;428&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;figcaption&gt;
       Thanks to Roberto Alfonso Apicella for the photo.
     &lt;/figcaption&gt;&lt;/figure&gt;

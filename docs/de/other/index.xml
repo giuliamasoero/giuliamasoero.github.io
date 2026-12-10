@@ -104,7 +104,14 @@
 
 &lt;figure  &gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;logo_msca.png&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable width=&#34;180px&#34; /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp 400w,
+               /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_384a142cbaa4a8fcbb89d3d5ca4a58a0.webp 760w,
+               /media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
+               src=&#34;/media/logo_msca_hu02aa61ae1d9de35cbe238d2676170cb9_31931_cfaebd8500b9d69414803394950e5b1b.webp&#34;
+               width=&#34;180px&#34;
+               height=&#34;358&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/a&gt;
 &lt;p&gt; &lt;/p&gt;
@@ -370,7 +377,14 @@
 
 &lt;figure  id=&#34;figure-danke-an-roberto-alfonso-apicella-für-das-foto&#34;&gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;Women.jpeg&#34; alt=&#34;Gruppenfoto vom Veranstaltung &amp;#39;Frauen in den Naturwissenschaften&amp;#39;, organisiert von ANP und GPSO&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Gruppenfoto vom Veranstaltung &amp;#39;Frauen in den Naturwissenschaften&amp;#39;, organisiert von ANP und GPSO&#34; srcset=&#34;
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp 400w,
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_4ce3fc88c46ed37c9afcfdf34bb16b93.webp 760w,
+               /media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;/media/women_hu1c11f39965818e9ff13b93d9c3938bab_71124_51b9baded51837d65d4403b5c080ff06.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;428&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;figcaption&gt;
       Danke an Roberto Alfonso Apicella für das Foto.
     &lt;/figcaption&gt;&lt;/figure&gt;
