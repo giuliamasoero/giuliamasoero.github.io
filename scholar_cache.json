@@ -1,7 +1,7 @@
 {
   "h_index": 11,
-  "total_cites": 319,
-  "fetched": "10 December 2026",
+  "total_cites": 324,
+  "fetched": "27 December 2026",
   "works": [
     {
       "key": "thedifferencebetweengeneralistandspecialisttheeffectsofwidefluctuationsinmainfoodabundanceonnumbersandreproductionoftwocoexistingpredators",
@@ -9,7 +9,7 @@
       "author": "E Korpimäki, K Hongisto, G Masoero, T Laaksonen",
       "journal": "Journal of Avian Biology",
       "number": "51 (8)",
-      "cites": 45,
+      "cites": 47,
       "year": 2020
     },
     {
@@ -63,8 +63,17 @@
       "author": "ER Ivimey-Cook, A Sánchez-Tójar, I Berberi, A Culina, DG Roche, ...",
       "journal": "Proceedings of the Royal Society B: Biological Sciences",
       "number": "292 (2055)",
-      "cites": 18,
+      "cites": 20,
       "year": 2025
+    },
+    {
+      "key": "traitspecificsensitivedevelopmentalwindowswinggrowthbestintegratesweatherconditionsencounteredthroughoutthedevelopmentofnestlingalpineswifts",
+      "title": "Trait‐specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts",
+      "author": "G Masoero, MN Dumas, JGA Martin, P Bize",
+      "journal": "Ecology and Evolution",
+      "number": "14 (6), e11491",
+      "cites": 16,
+      "year": 2024
     },
     {
       "key": "theeffectoftreelineproximityonpredationpressureanexperimentwithartificialnestsalongelevationalgradientsintheeuropeanalps",
@@ -74,15 +83,6 @@
       "number": "63 (3), 395-405",
       "cites": 16,
       "year": 2016
-    },
-    {
-      "key": "traitspecificsensitivedevelopmentalwindowswinggrowthbestintegratesweatherconditionsencounteredthroughoutthedevelopmentofnestlingalpineswifts",
-      "title": "Trait‐specific sensitive developmental windows: Wing growth best integrates weather conditions encountered throughout the development of nestling Alpine swifts",
-      "author": "G Masoero, MN Dumas, JGA Martin, P Bize",
-      "journal": "Ecology and Evolution",
-      "number": "14 (6), e11491",
-      "cites": 15,
-      "year": 2024
     },
     {
       "key": "apparentconstantadultsurvivalofasandmartinripariaripariapopulationinrelationtoclimaticvariables",
